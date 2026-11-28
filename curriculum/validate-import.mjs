@@ -19,7 +19,7 @@ const errors = [];
 const add = (path, message) => errors.push(`${path}: ${message}`);
 const isObject = value => value !== null && typeof value === "object" && !Array.isArray(value);
 const nonEmpty = value => typeof value === "string" && value.trim().length > 0;
-const validDate = value => typeof value === "string" && /^\\d{4}-\\d{2}-\\d{2}$/.test(value) && !Number.isNaN(Date.parse(value));
+const validDate = value => typeof value === "string" && /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(value));
 const unique = (items, path, key = x => x) => {
   const seen = new Set();
   for (const item of items) {
