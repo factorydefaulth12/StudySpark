@@ -81,3 +81,7 @@ The catalog.json file contains a small set of example systems to prove the data 
 8. Learner curriculum selection and private progress.
 9. Teacher/classroom assignments and parent links.
 10. Moderated national, continental and global communities.
+
+## Curriculum import preparation
+
+Use [IMPORT_GUIDE.md](./IMPORT_GUIDE.md) for the source, rights, validation and human-review workflow. Start with [import-template.json](./import-template.json), follow [import.schema.json](./import.schema.json), and run the local structural check with `node curriculum/validate-import.mjs path/to/your-batch.json`. A passing check is not factual verification or publication approval.
