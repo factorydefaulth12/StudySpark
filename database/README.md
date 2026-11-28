@@ -1,0 +1,29 @@
+# StudySpark database foundation
+
+This folder contains the first database blueprint for the global curriculum engine.
+
+## Files
+- schema.sql: curriculum catalogue tables, indexes and Row Level Security.
+- verification.sql: read-only checks to run after applying the schema.
+
+## Important
+This is a schema file, not a deployed database. It has not been applied to a Supabase project or tested against a live database. Apply it only to a newly created, dedicated StudySpark Supabase project after reviewing it. Do not use the MUSICALI or Acoulys projects.
+
+The schema contains public curriculum catalogue records only. It does not yet create student profiles, parent links, school accounts, classroom rosters, assignments, progress records or community features. Those need a separate identity and permissions design.
+
+## Security model
+- RLS is enabled on every table.
+- Public catalogue tables are read-only to anon/authenticated clients.
+- Syllabus versions, topics, objectives and citations are visible publicly only after a syllabus version is published or archived.
+- Curriculum review records are not granted to client roles.
+- Browser code must never contain a Supabase service-role or secret key.
+- Table grants and RLS policies are both configured. Policies alone do not revoke existing privileges.
+
+## Applying later
+1. Create a separate Supabase project named for StudySpark.
+2. Review the SQL and the current Supabase project Data API settings.
+3. Run schema.sql in that project's SQL Editor.
+4. Run the checks in verification.sql.
+5. Add migration history and automated RLS tests before treating this as production-ready.
+
+Do not connect the static explorer to this schema until the project URL and publishable key are configured and the schema has been verified.
