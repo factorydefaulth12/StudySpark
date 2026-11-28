@@ -1,0 +1,83 @@
+# StudySpark Global Curriculum Engine
+**Status:** Architecture v1.0 • foundation only • not a verified global curriculum database
+
+## Product scope
+StudySpark serves learners aged **13–19**, targeting internal navigation bands **EQ_G8–EQ_G13**. Local grade/year/class names, chronological age, qualifications and internal bands are distinct fields. The EQ labels are product navigation aids only, never official equivalencies. Grade 13 is not a universal school level.
+
+## Core architecture
+Keep three bounded domains separate:
+1. **Curriculum Engine:** what a learner is expected to learn, by jurisdiction, education system, authority, programme, qualification, syllabus version, subject, topic, subtopic and learning objective.
+2. **Learning Engine:** explanations, lesson plans, examples, practice, assessments and feedback.
+3. **Academic Records Engine:** learner selections, attempts, progress, mastery and completion history.
+
+School/classroom and community features are separate domains that consume carefully permissioned curriculum and progress data.
+
+## Curriculum hierarchy
+Country or international programme → education system → jurisdiction/authority → local academic level → qualification/pathway → syllabus version → subject → topic → subtopic → learning objective.
+
+A country may contain multiple authorities and pathways. International programmes are not countries. A shared concept may be reused across curricula, but each syllabus mapping retains its own objective, source and version.
+
+## Minimum records
+- countries: ISO code, official display name, status
+- education_systems: country or international scope, name, description
+- authorities: jurisdiction, authority type, official domain
+- academic_levels: local name, sequence, age guidance (not hard age gates)
+- qualifications: awarding body, level, pathway, active dates
+- subjects: canonical concept ID, local title, language
+- syllabus_versions: qualification, subject, code, version label, effective dates, status
+- topics: syllabus version, parent topic, title, sequence
+- learning_objectives: topic, objective text, cognitive level, sequence
+- sources: publisher, official URL, publication date, access date, licence/usage notes
+- verification_records: reviewer, evidence, decision, date, audit trail
+- learner_curricula: user, selected pathways, local level, selected subjects
+- progress_records: learner, objective, status, attempts, mastery evidence, timestamps
+
+## Data quality and publication
+Lifecycle: Draft → In review → Approved → Published → Archived.
+A syllabus is not publishable as verified without a source record, authority/publisher, document or URL, version/effective date where available, reviewer and review date. Keep the previous version so historical progress is not silently reinterpreted. Record uncertainty explicitly.
+
+Coverage statuses: Not started; Planned; Research required; In collection; In review; Verified/published; Archived/superseded.
+Do not show a country as fully covered just because it has a directory entry. Track coverage by jurisdiction × qualification × subject × syllabus version.
+
+## Cross-curriculum mapping
+Map learning objectives and concepts, not just topic-name strings. Store mapping type (exact, partial, prerequisite, related), confidence, reviewer, evidence and version references. Do not imply two curricula are equivalent because their titles look similar.
+
+## Onboarding and eligibility
+Collect only what is needed: age band/date-of-birth handling compliant with local law, country, jurisdiction, school system, local grade/year, qualification/pathway and chosen subjects. Under-13 users are ineligible. The 13–14 parental-consent/linked-parent flow and independent 15–19 registration rule are product requirements subject to jurisdiction-specific legal review. Avoid collecting exact birth dates unless needed; store the minimum age evidence possible.
+
+## Roles and access boundaries
+- Student: own profile, learning activity and own progress.
+- Parent/guardian: only explicitly linked learner records and permitted progress summaries.
+- School administrator: verified school workspace and school-level roster controls.
+- Teacher: only assigned classrooms and enrolled learners.
+- Curriculum editor/reviewer: content workflow permissions, not general access to private learner data.
+- Platform administrator: audited, least-privilege access.
+
+Parents must not automatically see unrelated private student communications. Schools must not see students outside their authorised school/class. Students must never see another learner's private progress.
+
+## Community separation and safety
+National, continental and global communities are not part of the curriculum database. Build them only after authentication, age-appropriate moderation, reporting/blocking, anti-harassment controls, privacy defaults and escalation processes exist. Do not expose email addresses, exact birth dates, school rosters or private progress to other students.
+
+## Technical implementation notes
+- Keep the public curriculum catalogue read-only for unauthenticated visitors.
+- Store source documents and metadata separately; check licensing before reproducing syllabus text.
+- Use stable IDs, foreign keys, uniqueness constraints and audit timestamps.
+- Keep credentials and service-role secrets out of this public repository.
+- Use a dedicated StudySpark backend project. Do not reuse the MUSICALI or Acoulys database.
+- Apply row-level security to every learner-linked table before enabling real accounts.
+- Seed only clearly labelled sample/planning records until each official source is reviewed.
+
+## Current foundation preview
+The catalog.json file contains a small set of example systems to prove the data shape. Every record is deliberately marked planned or research required. It is not an exhaustive list of countries, nor a claim that the listed subjects or syllabus details have been verified.
+
+## Next implementation sequence
+1. Country and jurisdiction directory with ISO identifiers.
+2. Authority and education-system registry.
+3. Local levels and non-authoritative EQ navigation mapping.
+4. Qualification and awarding-body registry.
+5. Subject catalogue and syllabus-version records.
+6. Topic trees and learning objectives.
+7. Source ingestion, verification and audit workflow.
+8. Learner curriculum selection and private progress.
+9. Teacher/classroom assignments and parent links.
+10. Moderated national, continental and global communities.
