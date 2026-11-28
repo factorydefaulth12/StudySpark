@@ -2,27 +2,32 @@
 
 **Study smarter. Grow stronger. Spark your potential.**
 
-StudySpark is an interactive study platform for students, bringing SAT practice, quizzes, flashcards, notes, study planning, progress tracking, and a customizable study companion into one place.
+StudySpark is an interactive study platform for students, with SAT-style practice, quizzes, flashcards, notes, study planning and a growing global curriculum initiative.
 
-## Features
-- SAT-style Reading and Writing and Math practice
-- Quizzes, flashcards, and study notes
-- Study planner and progress tracking
-- A dark, violet study-space interface
-- Spark companion preferences for a more personal study experience
-- A student community concept, with group chat planned for a future backend-connected version
+## Explore
+- [StudySpark study space](./index.html)
+- [Global Curriculum Explorer](./curriculum.html)
+- [Global Curriculum Engine architecture](./curriculum/README.md)
+- [Starter curriculum catalogue data](./curriculum/catalog.json)
 
-## Run locally
-Open `index.html` in a modern browser. No build step is required for the static demo.
+## Global curriculum direction
+StudySpark is being designed for learners aged **13–19**, with internal navigation bands EQ_G8–EQ_G13. These are not official cross-country grade equivalencies. Local grade/year names and qualifications remain authoritative.
 
-## Important notes
+The curriculum explorer is a **foundation preview**. Its sample directory entries are marked planned or research required. They are not a complete global syllabus collection and must not be presented as verified curricula.
+
+## Existing prototype
+Open index.html in a modern browser. The current study tools are a static, browser-based prototype. Notes, cards, tasks and practice progress are stored locally in that browser and do not automatically sync across devices.
+
+## Important project boundaries
+- The static demo does not provide secure user accounts, parent links, school workspaces, remote progress sync or live cross-user chat.
+- The community concept is not ready for launch. Student communities require authentication, privacy controls and active moderation.
+- The global curriculum catalogue must use official, dated sources and review records before content is marked verified.
 - This is an independent learning project, not an official College Board product. Practice questions and score estimates are not official SAT content or scores.
-- The static demo does not provide secure user accounts or live cross-user chat. Those features require a backend service with authentication, database security rules, and moderation tools.
-- Do not put passwords, service-role keys, or private student information in this public repository.
-- For student safety, display names should be public; email addresses, exact birth dates, and student IDs should remain private and should only be collected when truly necessary.
+- Do not put passwords, service-role keys or private student information in this public repository.
+- A dedicated StudySpark backend is required. Do not reuse the MUSICALI or Acoulys backend.
 
 ## Publish with GitHub Pages
-In the repository, open **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/(root)`, then save. Once GitHub finishes deployment, it will show the public site URL in the Pages settings.
+The repository's Pages workflow publishes the repository root. After a commit, check the GitHub Actions deployment run and Pages settings to confirm publication.
 
 ## Project status
-StudySpark is a work in progress. Features and content may change as the project develops.
+Work in progress. Features and curriculum coverage may change as development continues.
