@@ -9,6 +9,9 @@ StudySpark is an interactive study platform for students, with SAT-style practic
 - [Global Curriculum Explorer](./curriculum.html)
 - [Global Curriculum Engine architecture](./curriculum/README.md)
 - [Starter curriculum catalogue data](./curriculum/catalog.json)
+- [Database architecture and setup notes](./database/README.md)
+- [Curriculum database schema (review before applying)](./database/schema.sql)
+- [Database verification queries](./database/verification.sql)
 
 ## Global curriculum direction
 StudySpark is being designed for learners aged **13–19**, with internal navigation bands EQ_G8–EQ_G13. These are not official cross-country grade equivalencies. Local grade/year names and qualifications remain authoritative.
