@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0.0",
+  "batch_id": "replace-with-unique-batch-id",
+  "prepared_by": "replace-with-editor-or-team",
+  "prepared_at": "2026-11-28T00:00:00Z",
+  "notes": "Add one record per subject and syllabus version. This empty batch is a template, not curriculum content.",
+  "records": []
+}
