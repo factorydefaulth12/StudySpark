@@ -89,3 +89,12 @@ Use [IMPORT_GUIDE.md](./IMPORT_GUIDE.md) for the source, rights, validation and 
 ## Curriculum comparison preview
 
 The Global Curriculum Explorer includes a directory-level comparison of two listed systems. It reports exact subject-name overlaps and differences, plus each entry's listed qualification and local-level description. It does not claim syllabus equivalence. Similar or differently named subjects may cover overlapping concepts, and that cannot be established from directory labels alone. Objective-level comparison is a later phase requiring imported, versioned, source-backed learning objectives and human-reviewed mappings (exact, partial, prerequisite, or related).
+
+
+## Global subject taxonomy
+
+The [subject-taxonomy.json](./subject-taxonomy.json) file provides a curriculum-neutral starter vocabulary organised into broad subject families and example concepts. It is intentionally not an exhaustive inventory of every subject worldwide. The companion [subject-taxonomy.schema.json](./subject-taxonomy.schema.json) describes its data shape.
+
+The Global Curriculum Explorer reads this JSON file to power its searchable Subject Explorer. Canonical concepts are not the same thing as local school subject names: a local subject may map to several concepts, and a concept may appear under different local titles. Add a country, authority, qualification, grade or syllabus mapping only when a specific source and syllabus version support it. The current taxonomy contains no verified country-to-subject mappings.
+
+When extending the taxonomy, use stable lowercase IDs, avoid duplicate concepts, document meaningful scope changes, and preserve the distinction between a broad subject family and a specific curriculum offering.
