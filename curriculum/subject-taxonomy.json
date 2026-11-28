@@ -1,0 +1,555 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "StudySpark Global Subject Taxonomy",
+  "version": "0.1.0",
+  "status": "starter_taxonomy",
+  "purpose": "A curriculum-neutral index of broad subject families and example subfields. It is not an exhaustive list of school subjects and does not assert that every subfield is taught in every country or grade.",
+  "age_scope": {
+    "min": 13,
+    "max": 19,
+    "internal_bands": [
+      "EQ_G8",
+      "EQ_G9",
+      "EQ_G10",
+      "EQ_G11",
+      "EQ_G12",
+      "EQ_G13"
+    ]
+  },
+  "mapping_rules": [
+    "Keep canonical subject concepts separate from each education system's local subject title.",
+    "A local subject may map to multiple canonical concepts, and one concept may appear under different local titles.",
+    "Only create a curriculum mapping when supported by a specific syllabus version and source.",
+    "Do not infer grade level, examination status, or availability from this taxonomy."
+  ],
+  "families": [
+    {
+      "id": "languages-literature",
+      "name": "Languages and Literature",
+      "description": "Language learning, communication, linguistics and literary study.",
+      "concepts": [
+        [
+          "language-arts",
+          "Language Arts"
+        ],
+        [
+          "english-language",
+          "English Language"
+        ],
+        [
+          "additional-languages",
+          "Additional and World Languages"
+        ],
+        [
+          "classical-languages",
+          "Classical Languages"
+        ],
+        [
+          "mother-tongue-languages",
+          "Mother Tongue and Heritage Languages"
+        ],
+        [
+          "linguistics",
+          "Linguistics"
+        ],
+        [
+          "literature",
+          "Literature"
+        ],
+        [
+          "creative-writing",
+          "Creative Writing"
+        ],
+        [
+          "communication",
+          "Communication and Rhetoric"
+        ],
+        [
+          "translation-interpreting",
+          "Translation and Interpreting"
+        ]
+      ]
+    },
+    {
+      "id": "mathematics",
+      "name": "Mathematics",
+      "description": "Number, structure, space, data and mathematical reasoning.",
+      "concepts": [
+        [
+          "arithmetic-number",
+          "Arithmetic and Number"
+        ],
+        [
+          "algebra",
+          "Algebra"
+        ],
+        [
+          "geometry",
+          "Geometry"
+        ],
+        [
+          "trigonometry",
+          "Trigonometry"
+        ],
+        [
+          "statistics",
+          "Statistics"
+        ],
+        [
+          "probability",
+          "Probability"
+        ],
+        [
+          "calculus",
+          "Calculus"
+        ],
+        [
+          "discrete-mathematics",
+          "Discrete Mathematics"
+        ],
+        [
+          "financial-mathematics",
+          "Financial Mathematics"
+        ],
+        [
+          "mathematical-modelling",
+          "Mathematical Modelling"
+        ]
+      ]
+    },
+    {
+      "id": "natural-sciences",
+      "name": "Natural Sciences",
+      "description": "Scientific study of the physical, chemical, biological and Earth systems.",
+      "concepts": [
+        [
+          "biology",
+          "Biology"
+        ],
+        [
+          "chemistry",
+          "Chemistry"
+        ],
+        [
+          "physics",
+          "Physics"
+        ],
+        [
+          "earth-science",
+          "Earth Science"
+        ],
+        [
+          "environmental-science",
+          "Environmental Science"
+        ],
+        [
+          "astronomy",
+          "Astronomy"
+        ],
+        [
+          "ecology",
+          "Ecology"
+        ],
+        [
+          "marine-science",
+          "Marine Science"
+        ],
+        [
+          "anatomy-physiology",
+          "Anatomy and Physiology"
+        ],
+        [
+          "scientific-method",
+          "Scientific Investigation"
+        ]
+      ]
+    },
+    {
+      "id": "social-sciences",
+      "name": "Social Sciences",
+      "description": "People, societies, institutions, behaviour and human geography.",
+      "concepts": [
+        [
+          "geography",
+          "Geography"
+        ],
+        [
+          "history",
+          "History"
+        ],
+        [
+          "economics",
+          "Economics"
+        ],
+        [
+          "government-politics",
+          "Government and Politics"
+        ],
+        [
+          "sociology",
+          "Sociology"
+        ],
+        [
+          "psychology",
+          "Psychology"
+        ],
+        [
+          "anthropology",
+          "Anthropology"
+        ],
+        [
+          "civics",
+          "Civics and Citizenship"
+        ],
+        [
+          "international-relations",
+          "International Relations"
+        ],
+        [
+          "social-studies",
+          "Social Studies"
+        ]
+      ]
+    },
+    {
+      "id": "humanities",
+      "name": "Humanities",
+      "description": "Human thought, culture, belief, ethics and interpretation.",
+      "concepts": [
+        [
+          "philosophy",
+          "Philosophy"
+        ],
+        [
+          "ethics",
+          "Ethics"
+        ],
+        [
+          "religious-studies",
+          "Religious Studies"
+        ],
+        [
+          "world-cultures",
+          "World Cultures"
+        ],
+        [
+          "classical-studies",
+          "Classical Studies"
+        ],
+        [
+          "heritage-studies",
+          "Heritage Studies"
+        ],
+        [
+          "media-studies",
+          "Media Studies"
+        ],
+        [
+          "cultural-studies",
+          "Cultural Studies"
+        ]
+      ]
+    },
+    {
+      "id": "technology-computing",
+      "name": "Technology and Computing",
+      "description": "Digital systems, computing, information and responsible technology use.",
+      "concepts": [
+        [
+          "digital-literacy",
+          "Digital Literacy"
+        ],
+        [
+          "computer-science",
+          "Computer Science"
+        ],
+        [
+          "programming",
+          "Programming"
+        ],
+        [
+          "information-technology",
+          "Information Technology"
+        ],
+        [
+          "data-science",
+          "Data Science"
+        ],
+        [
+          "artificial-intelligence",
+          "Artificial Intelligence"
+        ],
+        [
+          "cybersecurity",
+          "Cybersecurity"
+        ],
+        [
+          "networks",
+          "Computer Networks"
+        ],
+        [
+          "databases",
+          "Databases"
+        ],
+        [
+          "human-computer-interaction",
+          "Human-Computer Interaction"
+        ]
+      ]
+    },
+    {
+      "id": "business-economics",
+      "name": "Business and Economics",
+      "description": "Enterprise, finance, management, markets and organisations.",
+      "concepts": [
+        [
+          "business-studies",
+          "Business Studies"
+        ],
+        [
+          "accounting",
+          "Accounting"
+        ],
+        [
+          "entrepreneurship",
+          "Entrepreneurship"
+        ],
+        [
+          "marketing",
+          "Marketing"
+        ],
+        [
+          "management",
+          "Business Management"
+        ],
+        [
+          "finance",
+          "Finance"
+        ],
+        [
+          "commerce",
+          "Commerce"
+        ],
+        [
+          "business-law",
+          "Business Law"
+        ],
+        [
+          "supply-chain",
+          "Supply Chain and Operations"
+        ],
+        [
+          "economics-applied",
+          "Applied Economics"
+        ]
+      ]
+    },
+    {
+      "id": "creative-performing-arts",
+      "name": "Creative and Performing Arts",
+      "description": "Visual, musical, dramatic and other creative practices.",
+      "concepts": [
+        [
+          "visual-arts",
+          "Visual Arts"
+        ],
+        [
+          "art-design",
+          "Art and Design"
+        ],
+        [
+          "music",
+          "Music"
+        ],
+        [
+          "drama-theatre",
+          "Drama and Theatre"
+        ],
+        [
+          "dance",
+          "Dance"
+        ],
+        [
+          "film-media-production",
+          "Film and Media Production"
+        ],
+        [
+          "photography",
+          "Photography"
+        ],
+        [
+          "textiles-fashion",
+          "Textiles and Fashion"
+        ],
+        [
+          "crafts",
+          "Crafts and Making"
+        ]
+      ]
+    },
+    {
+      "id": "engineering-design",
+      "name": "Engineering and Design",
+      "description": "Design processes, applied engineering and making.",
+      "concepts": [
+        [
+          "design-technology",
+          "Design and Technology"
+        ],
+        [
+          "engineering-foundations",
+          "Engineering Foundations"
+        ],
+        [
+          "mechanical-engineering",
+          "Mechanical Engineering"
+        ],
+        [
+          "electrical-electronics",
+          "Electrical and Electronic Systems"
+        ],
+        [
+          "civil-engineering",
+          "Civil Engineering"
+        ],
+        [
+          "product-design",
+          "Product Design"
+        ],
+        [
+          "technical-drawing",
+          "Technical Drawing"
+        ],
+        [
+          "robotics",
+          "Robotics"
+        ],
+        [
+          "materials-science",
+          "Materials and Materials Processing"
+        ]
+      ]
+    },
+    {
+      "id": "health-physical-education",
+      "name": "Health and Physical Education",
+      "description": "Health knowledge, wellbeing, movement and physical activity.",
+      "concepts": [
+        [
+          "health-education",
+          "Health Education"
+        ],
+        [
+          "physical-education",
+          "Physical Education"
+        ],
+        [
+          "human-movement",
+          "Human Movement"
+        ],
+        [
+          "sports-science",
+          "Sports Science"
+        ],
+        [
+          "nutrition-education",
+          "Nutrition Education"
+        ],
+        [
+          "mental-wellbeing-literacy",
+          "Mental Wellbeing Literacy"
+        ],
+        [
+          "first-aid-education",
+          "First Aid Education"
+        ],
+        [
+          "personal-social-education",
+          "Personal and Social Education"
+        ]
+      ]
+    },
+    {
+      "id": "agriculture",
+      "name": "Agriculture and Food Systems",
+      "description": "Agricultural production, natural resources and food systems.",
+      "concepts": [
+        [
+          "agricultural-science",
+          "Agricultural Science"
+        ],
+        [
+          "crop-production",
+          "Crop Production"
+        ],
+        [
+          "animal-husbandry",
+          "Animal Husbandry"
+        ],
+        [
+          "soil-science",
+          "Soil Science"
+        ],
+        [
+          "agricultural-economics",
+          "Agricultural Economics"
+        ],
+        [
+          "horticulture",
+          "Horticulture"
+        ],
+        [
+          "forestry",
+          "Forestry"
+        ],
+        [
+          "food-science",
+          "Food Science"
+        ],
+        [
+          "fisheries-aquaculture",
+          "Fisheries and Aquaculture"
+        ]
+      ]
+    },
+    {
+      "id": "vocational-applied",
+      "name": "Vocational and Applied Learning",
+      "description": "Practical occupational and technical learning areas; offerings vary by country and provider.",
+      "concepts": [
+        [
+          "hospitality-tourism",
+          "Hospitality and Tourism"
+        ],
+        [
+          "construction-trades",
+          "Construction Trades"
+        ],
+        [
+          "automotive-studies",
+          "Automotive Studies"
+        ],
+        [
+          "health-social-care",
+          "Health and Social Care"
+        ],
+        [
+          "office-administration",
+          "Office Administration"
+        ],
+        [
+          "electrical-installation",
+          "Electrical Installation"
+        ],
+        [
+          "fashion-garment-production",
+          "Fashion and Garment Production"
+        ],
+        [
+          "technical-vocational-foundations",
+          "Technical and Vocational Foundations"
+        ]
+      ]
+    }
+  ]
+}
