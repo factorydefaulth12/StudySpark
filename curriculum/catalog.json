@@ -1,0 +1,330 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_status": "foundation_preview_not_verified",
+  "age_eligibility": {
+    "minimum": 13,
+    "maximum": 19
+  },
+  "internal_target_bands": [
+    "EQ_G8",
+    "EQ_G9",
+    "EQ_G10",
+    "EQ_G11",
+    "EQ_G12",
+    "EQ_G13"
+  ],
+  "equivalence_warning": "Internal navigation bands only. Never present as official cross-country grade equivalence.",
+  "systems": [
+    {
+      "id": "ng-waec",
+      "country": "Nigeria",
+      "authority_scope": "national_and_state",
+      "system": "National + state education structure",
+      "pathways": [
+        "WAEC WASSCE",
+        "NECO SSCE",
+        "BECE"
+      ],
+      "region": "Africa",
+      "coverage_status": "research_required",
+      "source_status": "not_attached",
+      "local_levels": [
+        "JSS",
+        "SS"
+      ],
+      "subjects": [
+        "English Language",
+        "Mathematics",
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "Agricultural Science",
+        "Economics",
+        "Government",
+        "Literature-in-English",
+        "Further Mathematics",
+        "Visual Arts",
+        "Computer Studies"
+      ]
+    },
+    {
+      "id": "uk-eng",
+      "country": "United Kingdom",
+      "jurisdiction": "England",
+      "system": "National Curriculum and qualification pathways",
+      "pathways": [
+        "GCSE",
+        "A level",
+        "Vocational qualifications"
+      ],
+      "region": "Europe",
+      "coverage_status": "research_required",
+      "source_status": "not_attached",
+      "local_levels": [
+        "Key Stage 3",
+        "Key Stage 4",
+        "Key Stage 5"
+      ],
+      "subjects": [
+        "English",
+        "Mathematics",
+        "Science",
+        "Computing",
+        "History",
+        "Geography",
+        "Languages",
+        "Art and Design",
+        "Design and Technology",
+        "Music",
+        "Physical Education"
+      ]
+    },
+    {
+      "id": "us",
+      "country": "United States",
+      "authority_scope": "state_and_local",
+      "system": "State and local standards",
+      "pathways": [
+        "High school diploma pathways",
+        "AP",
+        "IB",
+        "State assessments"
+      ],
+      "region": "North America",
+      "coverage_status": "research_required",
+      "source_status": "not_attached",
+      "local_levels": [
+        "Middle school",
+        "High school"
+      ],
+      "subjects": [
+        "English Language Arts",
+        "Mathematics",
+        "Science",
+        "Social Studies",
+        "World Languages",
+        "Arts",
+        "Computer Science",
+        "Health and Physical Education"
+      ]
+    },
+    {
+      "id": "za",
+      "country": "South Africa",
+      "system": "CAPS",
+      "pathways": [
+        "National Senior Certificate"
+      ],
+      "region": "Africa",
+      "coverage_status": "research_required",
+      "source_status": "not_attached",
+      "local_levels": [
+        "GET",
+        "FET"
+      ],
+      "subjects": [
+        "Languages",
+        "Mathematics",
+        "Mathematical Literacy",
+        "Life Sciences",
+        "Physical Sciences",
+        "Geography",
+        "History",
+        "Accounting",
+        "Business Studies",
+        "Agricultural Sciences",
+        "Visual Arts"
+      ]
+    },
+    {
+      "id": "gh",
+      "country": "Ghana",
+      "system": "National pre-tertiary curriculum",
+      "pathways": [
+        "BECE",
+        "WASSCE"
+      ],
+      "region": "Africa",
+      "coverage_status": "planned",
+      "source_status": "not_attached",
+      "local_levels": [
+        "Basic 7–9",
+        "Senior High School"
+      ],
+      "subjects": [
+        "English Language",
+        "Mathematics",
+        "Integrated Science",
+        "Social Studies",
+        "Computing",
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "Economics",
+        "Government",
+        "Elective Mathematics"
+      ]
+    },
+    {
+      "id": "ke",
+      "country": "Kenya",
+      "system": "Competency-Based Curriculum",
+      "pathways": [
+        "Junior School",
+        "Senior School"
+      ],
+      "region": "Africa",
+      "coverage_status": "planned",
+      "source_status": "not_attached",
+      "local_levels": [
+        "Junior School",
+        "Senior School"
+      ],
+      "subjects": [
+        "Languages",
+        "Mathematics",
+        "Integrated Science",
+        "Social Studies",
+        "Pre-Technical Studies",
+        "Creative Arts",
+        "Agriculture",
+        "Life Skills"
+      ]
+    },
+    {
+      "id": "in-cbse",
+      "country": "India",
+      "jurisdiction": "CBSE",
+      "system": "Central Board of Secondary Education",
+      "pathways": [
+        "Secondary",
+        "Senior Secondary"
+      ],
+      "region": "Asia",
+      "coverage_status": "planned",
+      "source_status": "not_attached",
+      "local_levels": [
+        "Classes IX–XII"
+      ],
+      "subjects": [
+        "English",
+        "Mathematics",
+        "Science",
+        "Social Science",
+        "Computer Science",
+        "Physics",
+        "Chemistry",
+        "Biology",
+        "Economics",
+        "Accountancy",
+        "History"
+      ]
+    },
+    {
+      "id": "au",
+      "country": "Australia",
+      "authority_scope": "state_and_territory",
+      "system": "State and territory curricula with national frameworks",
+      "pathways": [
+        "Senior secondary certificates vary by jurisdiction"
+      ],
+      "region": "Oceania",
+      "coverage_status": "planned",
+      "source_status": "not_attached",
+      "local_levels": [
+        "Year 7–12"
+      ],
+      "subjects": [
+        "English",
+        "Mathematics",
+        "Science",
+        "Humanities",
+        "Languages",
+        "Technologies",
+        "The Arts",
+        "Health and Physical Education"
+      ]
+    },
+    {
+      "id": "sg",
+      "country": "Singapore",
+      "system": "Ministry of Education curriculum",
+      "pathways": [
+        "Singapore-Cambridge GCE pathways"
+      ],
+      "region": "Asia",
+      "coverage_status": "planned",
+      "source_status": "not_attached",
+      "local_levels": [
+        "Secondary",
+        "Post-secondary"
+      ],
+      "subjects": [
+        "English Language",
+        "Mathematics",
+        "Science",
+        "Humanities",
+        "Mother Tongue Languages",
+        "Computing",
+        "Art",
+        "Design and Technology"
+      ]
+    },
+    {
+      "id": "intl-cam",
+      "country": null,
+      "jurisdiction": "International",
+      "system": "Cambridge International",
+      "pathways": [
+        "Lower Secondary",
+        "IGCSE",
+        "International AS & A Level"
+      ],
+      "region": "International",
+      "coverage_status": "planned",
+      "source_status": "not_attached",
+      "local_levels": [
+        "Programme stages"
+      ],
+      "subjects": [
+        "English",
+        "Mathematics",
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "Global Perspectives",
+        "Computer Science",
+        "Economics",
+        "Business",
+        "Art and Design"
+      ]
+    },
+    {
+      "id": "intl-ib",
+      "country": null,
+      "jurisdiction": "International",
+      "system": "International Baccalaureate",
+      "pathways": [
+        "MYP",
+        "Diploma Programme",
+        "Career-related Programme"
+      ],
+      "region": "International",
+      "coverage_status": "planned",
+      "source_status": "not_attached",
+      "local_levels": [
+        "Programme years"
+      ],
+      "subjects": [
+        "Language and Literature",
+        "Language Acquisition",
+        "Individuals and Societies",
+        "Sciences",
+        "Mathematics",
+        "Arts",
+        "Design",
+        "Interdisciplinary learning"
+      ]
+    }
+  ]
+}
