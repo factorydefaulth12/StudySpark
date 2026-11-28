@@ -1,4 +1,4 @@
-name: Deploy MUSICALI to GitHub Pages
+name: Deploy StudySpark to GitHub Pages
 
 on:
   push:
@@ -24,7 +24,7 @@ jobs:
         uses: actions/configure-pages@v5
         with:
           enablement: true
-      - name: Upload MUSICALI website files
+      - name: Upload StudySpark website files
         uses: actions/upload-pages-artifact@v3
         with:
           path: "."
@@ -35,6 +35,6 @@ jobs:
     runs-on: ubuntu-latest
     needs: build
     steps:
-      - name: Publish MUSICALI
+      - name: Publish StudySpark
         id: deployment
         uses: actions/deploy-pages@v4
