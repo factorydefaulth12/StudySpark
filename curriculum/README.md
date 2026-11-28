@@ -85,3 +85,7 @@ The catalog.json file contains a small set of example systems to prove the data 
 ## Curriculum import preparation
 
 Use [IMPORT_GUIDE.md](./IMPORT_GUIDE.md) for the source, rights, validation and human-review workflow. Start with [import-template.json](./import-template.json), follow [import.schema.json](./import.schema.json), and run the local structural check with `node curriculum/validate-import.mjs path/to/your-batch.json`. A passing check is not factual verification or publication approval.
+
+## Curriculum comparison preview
+
+The Global Curriculum Explorer includes a directory-level comparison of two listed systems. It reports exact subject-name overlaps and differences, plus each entry's listed qualification and local-level description. It does not claim syllabus equivalence. Similar or differently named subjects may cover overlapping concepts, and that cannot be established from directory labels alone. Objective-level comparison is a later phase requiring imported, versioned, source-backed learning objectives and human-reviewed mappings (exact, partial, prerequisite, or related).
