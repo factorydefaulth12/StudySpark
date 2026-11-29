@@ -177,6 +177,12 @@
           "items": {
             "$ref": "#/$defs/objective"
           }
+        },
+        "children": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/topic"
+          }
         }
       }
     },
