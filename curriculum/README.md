@@ -149,3 +149,12 @@ All starter rows are research required and marked as lacking an attached officia
 - SQL adds lessons, objective links, sections, activities, questions and source links. Public read policies require both a published/archived syllabus and published/archived lesson with original or properly licensed rights status.
 - No client write privileges are granted. Content authoring and approval require a future authenticated, server-side editorial workflow.
 - Do not republish restricted textbook, examination-board or syllabus text. Write original explanations and examples, cite sources, and retain rights evidence.
+
+
+## Assessment Engine
+- `assessment-library.json` is an intentionally empty public catalogue template; `assessment-library.schema.json` defines question and assessment records.
+- Question records link to a specific syllabus subject version and verified learning objectives. Assessment definitions group reviewed questions and describe duration, attempt limits, question order and assessment type.
+- Public catalogue records contain prompts and options only. Never add correct answers, accepted responses, answer explanations or marking rubrics to public JSON or GitHub Pages.
+- Extended responses, research tasks and projects require teacher or qualified human review. Do not claim automated marking unless a separately validated grading method exists.
+- Run `node curriculum/validate-assessments.mjs` to check catalogue structure, syllabus references, objective links, source citations and publication gates.
+- The Assessment Studio currently displays an honest empty state. It is not a live quiz system and does not store student attempts.
