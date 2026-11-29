@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.0.0",
+  "directory_status": "starter_authority_directory_not_verified",
+  "country_code_standard": "ISO 3166-1 alpha-2",
+  "note": "Starter records only. This file is not a complete world country list or an official register of every education authority. Authority names, mandates, jurisdiction and URLs must be verified against current official publications before any record is approved or used to assert syllabus coverage.",
+  "countries": [
+    {
+      "country_code": "NG",
+      "country_name": "Nigeria",
+      "record_status": "research_required",
+      "authorities": [
+        {
+          "id": "ng-federal-moe",
+          "name": "Federal Ministry of Education",
+          "authority_type": "national",
+          "official_website": "https://education.gov.ng/",
+          "verification_status": "research_required"
+        },
+        {
+          "id": "ng-nerdc",
+          "name": "Nigerian Educational Research and Development Council (NERDC)",
+          "authority_type": "national",
+          "official_website": "https://nerdc.gov.ng/",
+          "verification_status": "research_required"
+        },
+        {
+          "id": "ng-waec",
+          "name": "West African Examinations Council (WAEC)",
+          "authority_type": "awarding_body",
+          "official_website": "https://www.waecnigeria.org/",
+          "verification_status": "research_required"
+        },
+        {
+          "id": "ng-neco",
+          "name": "National Examinations Council (NECO)",
+          "authority_type": "awarding_body",
+          "official_website": "https://neco.gov.ng/",
+          "verification_status": "research_required"
+        }
+      ],
+      "coverage_note": "Federal bodies, state ministries and examination bodies have different responsibilities. State-level records must be added separately."
+    },
+    {
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "record_status": "research_required",
+      "authorities": [
+        {
+          "id": "gb-eng-dfe",
+          "name": "Department for Education (England)",
+          "authority_type": "national",
+          "official_website": "https://www.gov.uk/government/organisations/department-for-education",
+          "verification_status": "research_required"
+        },
+        {
+          "id": "gb-eng-ofqual",
+          "name": "Ofqual (England)",
+          "authority_type": "national",
+          "official_website": "https://www.gov.uk/government/organisations/ofqual",
+          "verification_status": "research_required"
+        },
+        {
+          "id": "gb-scotland-sqa",
+          "name": "Scottish Qualifications Authority",
+          "authority_type": "awarding_body",
+          "official_website": "https://www.sqa.org.uk/",
+          "verification_status": "research_required"
+        },
+        {
+          "id": "gb-wales-qualifications",
+          "name": "Qualifications Wales",
+          "authority_type": "regional",
+          "official_website": "https://qualifications.wales/",
+          "verification_status": "research_required"
+        },
+        {
+          "id": "gb-ni-ccea",
+          "name": "Council for the Curriculum, Examinations and Assessment (Northern Ireland)",
+          "authority_type": "regional",
+          "official_website": "https://ccea.org.uk/",
+          "verification_status": "research_required"
+        }
+      ],
+      "coverage_note": "The UK is not one uniform school curriculum. England, Scotland, Wales and Northern Ireland require distinct jurisdiction records."
+    },
+    {
+      "country_code": "US",
+      "country_name": "United States",
+      "record_status": "research_required",
+      "authorities": [
+        {
+          "id": "us-education-dept",
+          "name": "U.S. Department of Education",
+          "authority_type": "national",
+          "official_website": "https://www.ed.gov/",
+          "verification_status": "research_required"
+        },
+        {
+          "id": "us-state-authorities",
+          "name": "State education agencies",
+          "authority_type": "state",
+          "official_website": "https://www.ed.gov/",
+          "verification_status": "research_required"
+        }
+      ],
+      "coverage_note": "Education standards and school curricula are substantially state and local responsibilities. Add each state authority as its own record; do not imply a single national syllabus."
+    },
+    {
+      "country_code": "ZA",
+      "country_name": "South Africa",
+      "record_status": "research_required",
+      "authorities": [
+        {
+          "id": "za-dbe",
+          "name": "Department of Basic Education",
+          "authority_type": "national",
+          "official_website": "https://www.education.gov.za/",
+          "verification_status": "research_required"
+        },
+        {
+          "id": "za-umalusi",
+          "name": "Umalusi",
+          "authority_type": "national",
+          "official_website": "https://www.umalusi.org.za/",
+          "verification_status": "research_required"
+        }
+      ],
+      "coverage_note": "Curriculum policy, assessment and quality assurance functions should be represented separately."
+    },
+    {
+      "country_code": "GH",
+      "country_name": "Ghana",
+      "record_status": "research_required",
+      "authorities": [
+        {
+          "id": "gh-moe",
+          "name": "Ministry of Education",
+          "authority_type": "national",
+          "official_website": "https://moe.gov.gh/",
+          "verification_status": "research_required"
+        },
+        {
+          "id": "gh-nacca",
+          "name": "National Council for Curriculum and Assessment (NaCCA)",
+          "authority_type": "national",
+          "official_website": "https://nacca.gov.gh/",
+          "verification_status": "research_required"
+        },
+        {
+          "id": "gh-ges",
+          "name": "Ghana Education Service",
+          "authority_type": "national",
+          "official_website": "https://ges.gov.gh/",
+          "verification_status": "research_required"
+        },
+        {
+          "id": "gh-waec",
+          "name": "West African Examinations Council (WAEC)",
+          "authority_type": "awarding_body",
+          "official_website": "https://waecgh.org/",
+          "verification_status": "research_required"
+        }
+      ],
+      "coverage_note": "Curriculum development, school administration and examination functions should not be collapsed into one authority."
+    },
+    {
+      "country_code": "KE",
+      "country_name": "Kenya",
+      "record_status": "research_required",
+      "authorities": [
+        {
+          "id": "ke-moe",
+          "name": "Ministry of Education",
+          "authority_type": "national",
+          "official_website": "https://www.education.go.ke/",
+          "verification_status": "research_required"
+        },
+        {
+          "id": "ke-kicd",
+          "name": "Kenya Institute of Curriculum Development (KICD)",
+          "authority_type": "national",
+          "official_website": "https://kicd.ac.ke/",
+          "verification_status": "research_required"
+        },
+        {
+          "id": "ke-knec",
+          "name": "Kenya National Examinations Council (KNEC)",
+          "authority_type": "awarding_body",
+          "official_website": "https://www.knec.ac.ke/",
+          "verification_status": "research_required"
+        }
+      ],
+      "coverage_note": "Keep curriculum development and national assessment responsibilities as distinct authority records."
+    },
+    {
+      "country_code": "IN",
+      "country_name": "India",
+      "record_status": "research_required",
+      "authorities": [
+        {
+          "id": "in-moe",
+          "name": "Ministry of Education",
+          "authority_type": "national",
+          "official_website": "https://www.education.gov.in/",
+          "verification_status": "research_required"
+        },
+        {
+          "id": "in-ncert",
+          "name": "National Council of Educational Research and Training (NCERT)",
+          "authority_type": "national",
+          "official_website": "https://ncert.nic.in/",
+          "verification_status": "research_required"
+        },
+        {
+          "id": "in-cbse",
+          "name": "Central Board of Secondary Education (CBSE)",
+          "authority_type": "awarding_body",
+          "official_website": "https://www.cbse.gov.in/",
+          "verification_status": "research_required"
+        },
+        {
+          "id": "in-cisce",
+          "name": "Council for the Indian School Certificate Examinations (CISCE)",
+          "authority_type": "awarding_body",
+          "official_website": "https://cisce.org/",
+          "verification_status": "research_required"
+        }
+      ],
+      "coverage_note": "India has national, state and other school boards. CBSE is one pathway, not a proxy for every Indian learner."
+    },
+    {
+      "country_code": "AU",
+      "country_name": "Australia",
+      "record_status": "research_required",
+      "authorities": [
+        {
+          "id": "au-acara",
+          "name": "Australian Curriculum, Assessment and Reporting Authority (ACARA)",
+          "authority_type": "national",
+          "official_website": "https://www.acara.edu.au/",
+          "verification_status": "research_required"
+        },
+        {
+          "id": "au-qcaa",
+          "name": "Queensland Curriculum and Assessment Authority (QCAA)",
+          "authority_type": "state",
+          "official_website": "https://www.qcaa.qld.edu.au/",
+          "verification_status": "research_required"
+        },
+        {
+          "id": "au-vcaa",
+          "name": "Victorian Curriculum and Assessment Authority (VCAA)",
+          "authority_type": "state",
+          "official_website": "https://www.vcaa.vic.edu.au/",
+          "verification_status": "research_required"
+        }
+      ],
+      "coverage_note": "State and territory authorities and senior secondary certificates need individual records. This is only a small sample of jurisdictions."
+    },
+    {
+      "country_code": "SG",
+      "country_name": "Singapore",
+      "record_status": "research_required",
+      "authorities": [
+        {
+          "id": "sg-moe",
+          "name": "Ministry of Education",
+          "authority_type": "national",
+          "official_website": "https://www.moe.gov.sg/",
+          "verification_status": "research_required"
+        },
+        {
+          "id": "sg-seab",
+          "name": "Singapore Examinations and Assessment Board (SEAB)",
+          "authority_type": "awarding_body",
+          "official_website": "https://www.seab.gov.sg/",
+          "verification_status": "research_required"
+        }
+      ],
+      "coverage_note": "Curriculum policy and examination administration are represented separately."
+    }
+  ],
+  "international_programmes": [
+    {
+      "id": "international-cambridge",
+      "name": "Cambridge International",
+      "scope": "international",
+      "record_status": "research_required",
+      "official_website": "https://www.cambridgeinternational.org/",
+      "note": "International programme provider; not a country or national education authority."
+    },
+    {
+      "id": "international-ib",
+      "name": "International Baccalaureate",
+      "scope": "international",
+      "record_status": "research_required",
+      "official_website": "https://www.ibo.org/",
+      "note": "International programme provider; not a country or national education authority."
+    }
+  ]
+}
