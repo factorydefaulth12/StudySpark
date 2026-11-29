@@ -34,3 +34,7 @@ Do not connect the static explorer to this schema until the project URL and publ
 The education_authorities table supports parent-child authority relationships through parent_authority_id. This allows a national body to have state, province, territory or regional authority records beneath it without flattening them into one national curriculum. Authority records also have an optional authority_code, verification_status and effective-date fields. These fields are metadata only; they do not verify a record automatically.
 
 The starter authority directory in curriculum/authority-directory.json is static planning data and has not been imported into a database. Review the schema and source details before creating records. Keep international programme providers separate from country authorities.
+
+## Syllabus version metadata
+
+The syllabus_versions table includes nullable fields for the qualification-local subject mapping, examination year, official source URL, source document title, publication date and verification status. These fields are not evidence by themselves. Public syllabus content remains gated by publication_status, and only appropriately reviewed versions should be published. The static planning register contains placeholders only and is not imported into the database.
