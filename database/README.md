@@ -46,3 +46,8 @@ The curriculum_topics table supports parent-child topic trees, topic codes, topi
 ## Learning content tables
 
 The content engine uses content_lessons, content_lesson_objectives, content_lesson_sections, content_activities, content_activity_questions and content_lesson_sources. Public read access is conditional on the lesson and its syllabus version both being published or archived, and on the lesson's rights_status being original, open_licence or permission_granted. These tables receive no client write privileges; authoring and approval must happen through a future trusted server-side workflow. The curriculum SQL also normalizes previously malformed RLS statements for objective prerequisite and objective source-link tables.
+
+
+## Private answer keys
+
+Public content_activity_questions stores prompts and options only. Correct option IDs, model answers and grading explanations are stored separately in content_activity_answer_keys. The answer-key table has RLS enabled, receives no anon/authenticated grants, and has no client-facing read policy. A trusted server-side grading function must check answers and return appropriate feedback without exposing the answer key. Never store answer keys in the public GitHub Pages repository.
