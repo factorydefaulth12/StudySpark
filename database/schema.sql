@@ -247,14 +247,16 @@ revoke all on table public.countries, public.education_authorities, public.educa
  public.academic_levels, public.awarding_bodies, public.qualifications, public.subjects,
  public.syllabus_versions, public.curriculum_topics, public.learning_objectives,
  public.curriculum_sources, public.curriculum_reviews, public.curriculum_concept_mappings,
- public.qualification_subject_mappings
+ public.qualification_subject_mappings, public.objective_prerequisites,
+ public.curriculum_objective_sources
 from anon, authenticated;
 
 grant select on table public.countries, public.education_authorities, public.education_systems,
  public.academic_levels, public.awarding_bodies, public.qualifications, public.subjects,
  public.syllabus_versions, public.curriculum_topics, public.learning_objectives,
  public.curriculum_sources, public.curriculum_concept_mappings,
- public.qualification_subject_mappings, public.objective_prerequisites,\n public.curriculum_objective_sources to anon, authenticated;
+ public.qualification_subject_mappings, public.objective_prerequisites,
+ public.curriculum_objective_sources to anon, authenticated;
 
 create policy "Public read verified qualification subject mappings" on public.qualification_subject_mappings for select to anon, authenticated using (mapping_status = 'verified');
 create policy "Public read countries" on public.countries for select to anon, authenticated using (true);
