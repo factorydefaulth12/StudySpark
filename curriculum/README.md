@@ -112,3 +112,10 @@ The Global Curriculum Explorer reads this file to power its searchable authority
 The [qualification-directory.json](./qualification-directory.json) file and its [JSON schema](./qualification-directory.schema.json) provide a starter register of school-leaving qualifications, examinations, programmes and vocational pathways. It deliberately distinguishes record types and keeps country, jurisdiction, education-system, awarding-body and responsible-authority references separate. International programmes are not treated as countries.
 
 The explorer reads this file in the Qualification and Examination Directory section. Records are research required, not verified claims about current eligibility or syllabus coverage. In particular, reforms and transition cohorts (including Kenya and Singapore), decentralised systems, and state-specific pathways must be checked against dated official publications. EQ_G8–EQ_G13 labels are internal navigation tags only.
+
+
+## Subject-to-qualification mapping engine
+
+The [subject-qualification-map.json](./subject-qualification-map.json) file and its [JSON schema](./subject-qualification-map.schema.json) connect candidate local subject titles to canonical concepts in [subject-taxonomy.json](./subject-taxonomy.json), grouped by qualification IDs in [qualification-directory.json](./qualification-directory.json). The explorer supports qualification filtering and subject/concept search.
+
+All starter rows are research required and marked as lacking an attached official syllabus. They are discovery candidates, not confirmed subject offerings. Before verification, attach the exact official syllabus/specification, subject code, examination session or effective dates, rights/licensing review, and reviewer evidence. A local subject may map to multiple canonical concepts; the database stores one row per concept so those relationships remain queryable.
