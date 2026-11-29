@@ -119,3 +119,12 @@ The explorer reads this file in the Qualification and Examination Directory sect
 The [subject-qualification-map.json](./subject-qualification-map.json) file and its [JSON schema](./subject-qualification-map.schema.json) connect candidate local subject titles to canonical concepts in [subject-taxonomy.json](./subject-taxonomy.json), grouped by qualification IDs in [qualification-directory.json](./qualification-directory.json). The explorer supports qualification filtering and subject/concept search.
 
 All starter rows are research required and marked as lacking an attached official syllabus. They are discovery candidates, not confirmed subject offerings. Before verification, attach the exact official syllabus/specification, subject code, examination session or effective dates, rights/licensing review, and reviewer evidence. A local subject may map to multiple canonical concepts; the database stores one row per concept so those relationships remain queryable.
+
+
+## Syllabus Version Engine
+- `syllabus-version-register.json` is a planning register derived from the 86 candidate subject mappings across 11 qualification groups.
+- `syllabus-version.schema.json` defines the register shape.
+- All 86 subject rows are placeholders. Syllabus code, version label, examination year, effective dates, document title and publication date are deliberately null until an official, dated source is attached.
+- The explorer displays missing evidence as "Not yet verified". It does not invent topic lists or learning objectives.
+- The existing `syllabus_versions`, `curriculum_topics`, `learning_objectives` and `curriculum_sources` tables provide the normalized database structure. The schema adds nullable source/version evidence fields and an optional link to the qualification-local subject mapping.
+- A version must be reviewed against the exact qualification, subject, examination session and document. Historical versions should remain distinct so earlier learner progress is not silently reinterpreted.
