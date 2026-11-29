@@ -263,11 +263,17 @@ create table if not exists public.content_activity_questions (
  activity_id uuid not null references public.content_activities(id) on delete cascade,
  prompt text not null,
  options jsonb not null default '[]'::jsonb check (jsonb_typeof(options) = 'array'),
+ sequence_number integer not null default 0 check (sequence_number >= 0),
+ created_at timestamptz not null default now()
+);
+-- Answer keys are private. Never expose correct answers through the public content API.
+create table if not exists public.content_activity_answer_keys (
+ question_id uuid primary key references public.content_activity_questions(id) on delete cascade,
  correct_option_ids text[] not null default '{}',
  answer_text text,
  explanation text,
- sequence_number integer not null default 0 check (sequence_number >= 0),
- created_at timestamptz not null default now()
+ created_at timestamptz not null default now(),
+ updated_at timestamptz not null default now()
 );
 create table if not exists public.content_lesson_sources (
  lesson_id uuid not null references public.content_lessons(id) on delete cascade,
@@ -322,6 +328,7 @@ alter table public.content_lesson_objectives enable row level security;
 alter table public.content_lesson_sections enable row level security;
 alter table public.content_activities enable row level security;
 alter table public.content_activity_questions enable row level security;
+alter table public.content_activity_answer_keys enable row level security;
 alter table public.content_lesson_sources enable row level security;
 
 revoke all on table public.countries, public.education_authorities, public.education_systems,
@@ -329,7 +336,7 @@ revoke all on table public.countries, public.education_authorities, public.educa
  public.syllabus_versions, public.curriculum_topics, public.learning_objectives,
  public.curriculum_sources, public.curriculum_reviews, public.curriculum_concept_mappings,
  public.qualification_subject_mappings, public.objective_prerequisites,
- public.curriculum_objective_sources, public.content_lessons, public.content_lesson_objectives, public.content_lesson_sections, public.content_activities, public.content_activity_questions, public.content_lesson_sources
+ public.curriculum_objective_sources, public.content_lessons, public.content_lesson_objectives, public.content_lesson_sections, public.content_activities, public.content_activity_questions, public.content_lesson_sources, public.content_activity_answer_keys
 from anon, authenticated;
 
 grant select on table public.countries, public.education_authorities, public.education_systems,
