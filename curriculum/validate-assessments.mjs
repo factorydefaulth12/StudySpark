@@ -50,18 +50,25 @@ else {
   for(const id of q.source_reference_ids||[])if(!sourceIds.includes(id))add(p+".source_reference_ids",'source "'+id+'" is not declared');
   if(["published","archived"].includes(q.status)&&!nonEmpty(q.review_note))add(p+".review_note","published question requires a review note");
   if(["extended_response","research_task","project_task"].includes(q.question_type)&&q.manual_marking!==true)add(p+".manual_marking","must be true for human-reviewed response types");
-  if(Object.hasOwn(q,"correct_option_ids")||Object.hasOwn(q,"answer_text")||Object.hasOwn(q,"answer_explanation")||Object.hasOwn(q,"marking_rubric"))add(p,"answer keys and rubrics must never be stored in the public catalogue");
+  const privateFields=["correct_option_ids","answer_text","answer_explanation","explanation","accepted_answers","marking_rubric","rubric","model_answer","answer_key","solution","scoring_rules"];
+  for(const key of privateFields)if(Object.hasOwn(q,key))add(p+"."+key,"private answers, solutions and marking material must never be stored in the public catalogue");
  });
  unique(questionIds,"$.records");
+ if(!Array.isArray(library.assessments))add("$.assessments","must be an array");
  const assessmentIds=[];
- library.assessments?.forEach((a,i)=>{
+ (library.assessments||[]).forEach((a,i)=>{
   const p="$.assessments["+i+"]";
   if(!nonEmpty(a.id))add(p+".id","is required");else assessmentIds.push(a.id);
   for(const k of ["syllabus_record_id","qualification_id","local_subject_title","title","language"])if(!nonEmpty(a[k]))add(p+"."+k,"is required");
   if(!Array.isArray(a.question_ids)||!a.question_ids.length)add(p+".question_ids","at least one question is required");
   else for(const id of a.question_ids){const q=questionMap.get(id);if(!q)add(p+".question_ids",'unknown question "'+id+'"');else if(q.qualification_id!==a.qualification_id||q.local_subject_title!==a.local_subject_title||q.syllabus_record_id!==a.syllabus_record_id)add(p+".question_ids",'question "'+id+'" belongs to another syllabus');else if(["published","archived"].includes(a.status)&&!["published","archived"].includes(q.status))add(p+".question_ids",'question "'+id+'" is not published');}
   if(!Array.isArray(a.objective_ids)||!a.objective_ids.length)add(p+".objective_ids","at least one objective is required");
-  else for(const id of a.objective_ids)if(!objectives.has(id))add(p+".objective_ids",'unknown objective "'+id+'"');
+  else for(const id of a.objective_ids){
+   const found=objectives.get(id);
+   if(!found)add(p+".objective_ids",'unknown objective "'+id+'"');
+   else if(found.record.verification_status!=="verified"||found.record.qualification_id!==a.qualification_id||found.record.local_subject_title!==a.local_subject_title||found.record.syllabus_record_id!==a.syllabus_record_id)add(p+".objective_ids",'objective "'+id+'" is unverified or belongs to another syllabus');
+  }
+  if(!["draft","in_review","approved","published","archived"].includes(a.status))add(p+".status","has an unsupported value");
   if(["published","archived"].includes(a.status)&&!nonEmpty(a.review_note))add(p+".review_note","published assessment requires a review note");
  });
  unique(assessmentIds,"$.assessments");
