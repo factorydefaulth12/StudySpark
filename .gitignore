@@ -1,0 +1,9 @@
+# Firebase local configuration and secrets
+.firebase/
+.firebaserc
+functions/.env
+functions/.env.*
+!functions/.env.example
+node_modules/
+functions/node_modules/
+.DS_Store
