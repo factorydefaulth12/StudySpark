@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0.0",
+  "catalogue_status": "awaiting_approved_learning_objectives",
+  "note": "Empty learning-content library. Create lessons only for approved learning objectives. Use original explanations and examples, cite sources, and confirm rights for any third-party material. Do not include student personal data.",
+  "records": [],
+  "content_types": [
+    "lesson",
+    "worked_example",
+    "guided_practice",
+    "independent_practice",
+    "revision_summary",
+    "investigation",
+    "project"
+  ],
+  "section_types": [
+    "learning_goal",
+    "explanation",
+    "worked_example",
+    "key_idea",
+    "misconception",
+    "guided_step",
+    "reflection",
+    "summary"
+  ],
+  "activity_types": [
+    "short_answer",
+    "multiple_choice",
+    "matching",
+    "ordering",
+    "numeric_response",
+    "reflection",
+    "research_task",
+    "project_task"
+  ],
+  "field_guidance": {
+    "lesson_rule": "Each lesson must link to at least one approved learning objective and one syllabus version.",
+    "assessment_rule": "Questions must be original or licensed, have a defensible answer key, and be reviewed for age suitability and accuracy.",
+    "accessibility_rule": "Provide meaningful text alternatives for images/audio/video, captions or transcripts where relevant, and avoid colour-only instructions.",
+    "rights_rule": "Store citations and licence evidence. A URL alone does not grant permission to reproduce content."
+  }
+}
