@@ -1,0 +1,168 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://studyspark.example/curriculum/syllabus-version.schema.json",
+  "title": "StudySpark Syllabus Version Planning Register",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "register_status",
+    "note",
+    "records"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "register_status": {
+      "const": "syllabus_versions_not_yet_verified"
+    },
+    "note": {
+      "type": "string"
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "qualification_id",
+          "qualification_label",
+          "official_source_url",
+          "verification_status",
+          "subjects"
+        ],
+        "properties": {
+          "qualification_id": {
+            "type": "string"
+          },
+          "qualification_label": {
+            "type": "string"
+          },
+          "official_source_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "verification_status": {
+            "enum": [
+              "research_required",
+              "in_review",
+              "verified",
+              "archived"
+            ]
+          },
+          "subjects": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "local_subject_title",
+                "canonical_concept_ids",
+                "syllabus_code",
+                "version_label",
+                "examination_year",
+                "effective_from",
+                "effective_to",
+                "source_document_title",
+                "source_publication_date",
+                "official_source_url",
+                "coverage_status",
+                "verification_status",
+                "note"
+              ],
+              "properties": {
+                "local_subject_title": {
+                  "type": "string"
+                },
+                "canonical_concept_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "minItems": 1
+                },
+                "syllabus_code": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "version_label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "examination_year": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 2000,
+                  "maximum": 2100
+                },
+                "effective_from": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "format": "date"
+                },
+                "effective_to": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "format": "date"
+                },
+                "source_document_title": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "source_publication_date": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "format": "date"
+                },
+                "official_source_url": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "format": "uri"
+                },
+                "coverage_status": {
+                  "enum": [
+                    "not_started",
+                    "planned",
+                    "research_required",
+                    "in_collection",
+                    "in_review",
+                    "verified",
+                    "archived"
+                  ]
+                },
+                "verification_status": {
+                  "enum": [
+                    "research_required",
+                    "in_review",
+                    "verified",
+                    "archived"
+                  ]
+                },
+                "note": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
