@@ -45,3 +45,6 @@ Work in progress. Features and curriculum coverage may change as development con
 
 - [Syllabus version planning register](./curriculum/syllabus-version-register.json)
 - [Syllabus version register schema](./curriculum/syllabus-version.schema.json)
+
+- [Topic and learning objective catalogue](./curriculum/topic-objective-catalog.json)
+- [Topic and learning objective schema](./curriculum/topic-objective.schema.json)
