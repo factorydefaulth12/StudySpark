@@ -1,0 +1,608 @@
+{
+  "schema_version": "1.0.0",
+  "directory_status": "starter_qualification_directory_not_verified",
+  "note": "Starter pathway records only. Not a complete qualification register, not a statement of current eligibility, and not a syllabus database. Names, awarding relationships, jurisdiction, current reforms, subject specifications and URLs must be checked against dated official publications before approval.",
+  "records": [
+    {
+      "id": "ng-wassce",
+      "name": "West African Senior School Certificate Examination",
+      "short_name": "WASSCE",
+      "record_type": "school_leaving",
+      "scope": "national",
+      "country_code": "NG",
+      "jurisdiction": null,
+      "education_system_id": "ng-waec",
+      "awarding_body": "West African Examinations Council (Nigeria)",
+      "authority_ids": [
+        "ng-waec"
+      ],
+      "local_stage": "Senior secondary",
+      "internal_target_bands": [
+        "EQ_G11",
+        "EQ_G12",
+        "EQ_G13"
+      ],
+      "official_website": "https://www.waecnigeria.org/",
+      "verification_status": "research_required",
+      "relationship_note": "WAEC examination pathway; country-specific syllabus and examination-year versions must be linked separately."
+    },
+    {
+      "id": "ng-neco-ssce",
+      "name": "Senior School Certificate Examination (Internal)",
+      "short_name": "NECO SSCE",
+      "record_type": "school_leaving",
+      "scope": "national",
+      "country_code": "NG",
+      "jurisdiction": null,
+      "education_system_id": "ng-waec",
+      "awarding_body": "National Examinations Council",
+      "authority_ids": [
+        "ng-neco"
+      ],
+      "local_stage": "Senior secondary",
+      "internal_target_bands": [
+        "EQ_G11",
+        "EQ_G12",
+        "EQ_G13"
+      ],
+      "official_website": "https://neco.gov.ng/",
+      "verification_status": "research_required",
+      "relationship_note": "Separate from WASSCE. Confirm current examination names, subject syllabuses and year-specific formats."
+    },
+    {
+      "id": "ng-bece",
+      "name": "Basic Education Certificate Examination",
+      "short_name": "BECE",
+      "record_type": "assessment",
+      "scope": "subnational",
+      "country_code": "NG",
+      "jurisdiction": "State/FCT jurisdiction varies",
+      "education_system_id": "ng-waec",
+      "awarding_body": "State/FCT education authorities; examination arrangements vary",
+      "authority_ids": [
+        "ng-federal-moe"
+      ],
+      "local_stage": "Basic education transition",
+      "internal_target_bands": [
+        "EQ_G8",
+        "EQ_G9"
+      ],
+      "official_website": "https://education.gov.ng/",
+      "verification_status": "research_required",
+      "relationship_note": "Do not treat BECE as one single national awarding-body pathway. State and FCT arrangements require separate records."
+    },
+    {
+      "id": "eng-gcse",
+      "name": "General Certificate of Secondary Education",
+      "short_name": "GCSE",
+      "record_type": "school_qualification",
+      "scope": "subnational",
+      "country_code": "GB",
+      "jurisdiction": "England",
+      "education_system_id": "uk-eng",
+      "awarding_body": "Approved awarding organisations (varies by subject) ",
+      "authority_ids": [
+        "gb-eng-ofqual",
+        "gb-eng-dfe"
+      ],
+      "local_stage": "Key Stage 4",
+      "internal_target_bands": [
+        "EQ_G9",
+        "EQ_G10",
+        "EQ_G11"
+      ],
+      "official_website": "https://www.gov.uk/government/organisations/ofqual",
+      "verification_status": "research_required",
+      "relationship_note": "England-specific record. Scotland, Wales and Northern Ireland have distinct qualification systems and rules."
+    },
+    {
+      "id": "eng-a-level",
+      "name": "General Certificate of Education Advanced Level",
+      "short_name": "A level",
+      "record_type": "school_qualification",
+      "scope": "subnational",
+      "country_code": "GB",
+      "jurisdiction": "England",
+      "education_system_id": "uk-eng",
+      "awarding_body": "Approved awarding organisations (varies by subject)",
+      "authority_ids": [
+        "gb-eng-ofqual",
+        "gb-eng-dfe"
+      ],
+      "local_stage": "Key Stage 5",
+      "internal_target_bands": [
+        "EQ_G11",
+        "EQ_G12",
+        "EQ_G13"
+      ],
+      "official_website": "https://www.gov.uk/government/organisations/ofqual",
+      "verification_status": "research_required",
+      "relationship_note": "England-specific record. Subject specifications and awarding-body versions must be tracked individually."
+    },
+    {
+      "id": "eng-vocational",
+      "name": "Regulated vocational and technical qualifications",
+      "short_name": "Vocational",
+      "record_type": "vocational",
+      "scope": "subnational",
+      "country_code": "GB",
+      "jurisdiction": "England",
+      "education_system_id": "uk-eng",
+      "awarding_body": "Multiple Ofqual-regulated awarding organisations",
+      "authority_ids": [
+        "gb-eng-ofqual"
+      ],
+      "local_stage": "Key Stage 4–5 and other routes",
+      "internal_target_bands": [
+        "EQ_G9",
+        "EQ_G10",
+        "EQ_G11",
+        "EQ_G12",
+        "EQ_G13"
+      ],
+      "official_website": "https://www.gov.uk/government/organisations/ofqual",
+      "verification_status": "research_required",
+      "relationship_note": "A broad pathway category, not one qualification. Add each named qualification and specification as its own record."
+    },
+    {
+      "id": "us-diploma",
+      "name": "State and local high school diploma pathways",
+      "short_name": "High school diploma",
+      "record_type": "school_leaving",
+      "scope": "subnational",
+      "country_code": "US",
+      "jurisdiction": "State and local jurisdiction varies",
+      "education_system_id": "us",
+      "awarding_body": "State education agencies and local school districts",
+      "authority_ids": [
+        "us-state-authorities"
+      ],
+      "local_stage": "High school",
+      "internal_target_bands": [
+        "EQ_G9",
+        "EQ_G10",
+        "EQ_G11",
+        "EQ_G12"
+      ],
+      "official_website": "https://www.ed.gov/",
+      "verification_status": "research_required",
+      "relationship_note": "No single national high-school diploma syllabus. Graduation requirements vary by state and district."
+    },
+    {
+      "id": "us-ap",
+      "name": "Advanced Placement",
+      "short_name": "AP",
+      "record_type": "programme",
+      "scope": "international",
+      "country_code": "US",
+      "jurisdiction": "United States and participating schools internationally",
+      "education_system_id": "us",
+      "awarding_body": "College Board",
+      "authority_ids": [],
+      "local_stage": "High school advanced courses and exams",
+      "internal_target_bands": [
+        "EQ_G10",
+        "EQ_G11",
+        "EQ_G12"
+      ],
+      "official_website": "https://apcentral.collegeboard.org/",
+      "verification_status": "research_required",
+      "relationship_note": "AP is a course and assessment programme, not a school-leaving diploma. Each subject has its own current course framework."
+    },
+    {
+      "id": "za-nsc",
+      "name": "National Senior Certificate",
+      "short_name": "NSC",
+      "record_type": "school_leaving",
+      "scope": "national",
+      "country_code": "ZA",
+      "jurisdiction": null,
+      "education_system_id": "za",
+      "awarding_body": "Department of Basic Education; quality assurance by Umalusi",
+      "authority_ids": [
+        "za-dbe",
+        "za-umalusi"
+      ],
+      "local_stage": "Further Education and Training (FET) phase",
+      "internal_target_bands": [
+        "EQ_G10",
+        "EQ_G11",
+        "EQ_G12"
+      ],
+      "official_website": "https://www.education.gov.za/",
+      "verification_status": "research_required",
+      "relationship_note": "CAPS subject requirements and assessment rules need source-by-source verification."
+    },
+    {
+      "id": "gh-bece",
+      "name": "Basic Education Certificate Examination",
+      "short_name": "BECE",
+      "record_type": "assessment",
+      "scope": "national",
+      "country_code": "GH",
+      "jurisdiction": null,
+      "education_system_id": "gh",
+      "awarding_body": "West African Examinations Council (Ghana)",
+      "authority_ids": [
+        "gh-waec"
+      ],
+      "local_stage": "Junior High School completion",
+      "internal_target_bands": [
+        "EQ_G8",
+        "EQ_G9"
+      ],
+      "official_website": "https://waecgh.org/",
+      "verification_status": "research_required",
+      "relationship_note": "Keep Ghana's BECE curriculum and examination details distinct from other countries using the same examination name."
+    },
+    {
+      "id": "gh-wassce",
+      "name": "West African Senior School Certificate Examination",
+      "short_name": "WASSCE",
+      "record_type": "school_leaving",
+      "scope": "national",
+      "country_code": "GH",
+      "jurisdiction": null,
+      "education_system_id": "gh",
+      "awarding_body": "West African Examinations Council (Ghana)",
+      "authority_ids": [
+        "gh-waec"
+      ],
+      "local_stage": "Senior High School",
+      "internal_target_bands": [
+        "EQ_G11",
+        "EQ_G12",
+        "EQ_G13"
+      ],
+      "official_website": "https://waecgh.org/",
+      "verification_status": "research_required",
+      "relationship_note": "Country-specific Ghana syllabuses and examination-year versions must be linked separately."
+    },
+    {
+      "id": "ke-kjsea",
+      "name": "Kenya Junior School Education Assessment",
+      "short_name": "KJSEA",
+      "record_type": "assessment",
+      "scope": "national",
+      "country_code": "KE",
+      "jurisdiction": null,
+      "education_system_id": "ke",
+      "awarding_body": "Kenya National Examinations Council",
+      "authority_ids": [
+        "ke-knec"
+      ],
+      "local_stage": "Junior School transition",
+      "internal_target_bands": [
+        "EQ_G8",
+        "EQ_G9"
+      ],
+      "official_website": "https://www.knec.ac.ke/",
+      "verification_status": "research_required",
+      "relationship_note": "Current CBC transition and assessment naming must be checked against the latest official KNEC and Ministry publications."
+    },
+    {
+      "id": "ke-kcse",
+      "name": "Kenya Certificate of Secondary Education",
+      "short_name": "KCSE",
+      "record_type": "school_leaving",
+      "scope": "national",
+      "country_code": "KE",
+      "jurisdiction": null,
+      "education_system_id": "ke",
+      "awarding_body": "Kenya National Examinations Council",
+      "authority_ids": [
+        "ke-knec"
+      ],
+      "local_stage": "Senior secondary legacy and transition cohorts",
+      "internal_target_bands": [
+        "EQ_G11",
+        "EQ_G12",
+        "EQ_G13"
+      ],
+      "official_website": "https://www.knec.ac.ke/",
+      "verification_status": "research_required",
+      "relationship_note": "Retain as a versioned/transitioning pathway. Verify which cohorts and years remain eligible under current reforms."
+    },
+    {
+      "id": "in-cbse-x",
+      "name": "CBSE Secondary School Examination",
+      "short_name": "CBSE Class X",
+      "record_type": "school_qualification",
+      "scope": "national",
+      "country_code": "IN",
+      "jurisdiction": "CBSE",
+      "education_system_id": "in-cbse",
+      "awarding_body": "Central Board of Secondary Education",
+      "authority_ids": [
+        "in-cbse"
+      ],
+      "local_stage": "Class X",
+      "internal_target_bands": [
+        "EQ_G9",
+        "EQ_G10"
+      ],
+      "official_website": "https://www.cbse.gov.in/",
+      "verification_status": "research_required",
+      "relationship_note": "One Indian board pathway only. Subject combinations, assessment rules and curriculum versions require current CBSE sources."
+    },
+    {
+      "id": "in-cbse-xii",
+      "name": "CBSE Senior School Certificate Examination",
+      "short_name": "CBSE Class XII",
+      "record_type": "school_leaving",
+      "scope": "national",
+      "country_code": "IN",
+      "jurisdiction": "CBSE",
+      "education_system_id": "in-cbse",
+      "awarding_body": "Central Board of Secondary Education",
+      "authority_ids": [
+        "in-cbse"
+      ],
+      "local_stage": "Class XI–XII",
+      "internal_target_bands": [
+        "EQ_G11",
+        "EQ_G12"
+      ],
+      "official_website": "https://www.cbse.gov.in/",
+      "verification_status": "research_required",
+      "relationship_note": "One Indian board pathway only. Keep each subject syllabus and examination session versioned."
+    },
+    {
+      "id": "in-icse",
+      "name": "Indian Certificate of Secondary Education",
+      "short_name": "ICSE",
+      "record_type": "school_qualification",
+      "scope": "national",
+      "country_code": "IN",
+      "jurisdiction": "CISCE",
+      "education_system_id": "in-cbse",
+      "awarding_body": "Council for the Indian School Certificate Examinations",
+      "authority_ids": [
+        "in-cisce"
+      ],
+      "local_stage": "Class X",
+      "internal_target_bands": [
+        "EQ_G9",
+        "EQ_G10"
+      ],
+      "official_website": "https://cisce.org/",
+      "verification_status": "research_required",
+      "relationship_note": "CISCE pathway. Verify current subject syllabuses and examination regulations."
+    },
+    {
+      "id": "in-isc",
+      "name": "Indian School Certificate",
+      "short_name": "ISC",
+      "record_type": "school_leaving",
+      "scope": "national",
+      "country_code": "IN",
+      "jurisdiction": "CISCE",
+      "education_system_id": "in-cbse",
+      "awarding_body": "Council for the Indian School Certificate Examinations",
+      "authority_ids": [
+        "in-cisce"
+      ],
+      "local_stage": "Class XI–XII",
+      "internal_target_bands": [
+        "EQ_G11",
+        "EQ_G12"
+      ],
+      "official_website": "https://cisce.org/",
+      "verification_status": "research_required",
+      "relationship_note": "CISCE pathway. Verify current subject syllabuses and examination regulations."
+    },
+    {
+      "id": "au-qce",
+      "name": "Queensland Certificate of Education",
+      "short_name": "QCE",
+      "record_type": "school_leaving",
+      "scope": "subnational",
+      "country_code": "AU",
+      "jurisdiction": "Queensland",
+      "education_system_id": "au",
+      "awarding_body": "Queensland Curriculum and Assessment Authority",
+      "authority_ids": [
+        "au-qcaa"
+      ],
+      "local_stage": "Senior secondary",
+      "internal_target_bands": [
+        "EQ_G11",
+        "EQ_G12"
+      ],
+      "official_website": "https://www.qcaa.qld.edu.au/",
+      "verification_status": "research_required",
+      "relationship_note": "Queensland-specific certificate; do not generalise to other Australian states and territories."
+    },
+    {
+      "id": "au-vce",
+      "name": "Victorian Certificate of Education",
+      "short_name": "VCE",
+      "record_type": "school_leaving",
+      "scope": "subnational",
+      "country_code": "AU",
+      "jurisdiction": "Victoria",
+      "education_system_id": "au",
+      "awarding_body": "Victorian Curriculum and Assessment Authority",
+      "authority_ids": [
+        "au-vcaa"
+      ],
+      "local_stage": "Senior secondary",
+      "internal_target_bands": [
+        "EQ_G11",
+        "EQ_G12"
+      ],
+      "official_website": "https://www.vcaa.vic.edu.au/",
+      "verification_status": "research_required",
+      "relationship_note": "Victoria-specific certificate; subject study designs and assessment arrangements are versioned."
+    },
+    {
+      "id": "sg-o-level",
+      "name": "Singapore-Cambridge General Certificate of Education Ordinary Level",
+      "short_name": "GCE O-Level",
+      "record_type": "assessment",
+      "scope": "national",
+      "country_code": "SG",
+      "jurisdiction": null,
+      "education_system_id": "sg",
+      "awarding_body": "Singapore Examinations and Assessment Board with Cambridge assessment partnership",
+      "authority_ids": [
+        "sg-seab"
+      ],
+      "local_stage": "Secondary pathway",
+      "internal_target_bands": [
+        "EQ_G9",
+        "EQ_G10",
+        "EQ_G11"
+      ],
+      "official_website": "https://www.seab.gov.sg/",
+      "verification_status": "research_required",
+      "relationship_note": "Check current qualification transition timelines and subject syllabuses before assigning a cohort."
+    },
+    {
+      "id": "sg-a-level",
+      "name": "Singapore-Cambridge General Certificate of Education Advanced Level",
+      "short_name": "GCE A-Level",
+      "record_type": "school_leaving",
+      "scope": "national",
+      "country_code": "SG",
+      "jurisdiction": null,
+      "education_system_id": "sg",
+      "awarding_body": "Singapore Examinations and Assessment Board with Cambridge assessment partnership",
+      "authority_ids": [
+        "sg-seab"
+      ],
+      "local_stage": "Pre-university pathway",
+      "internal_target_bands": [
+        "EQ_G11",
+        "EQ_G12",
+        "EQ_G13"
+      ],
+      "official_website": "https://www.seab.gov.sg/",
+      "verification_status": "research_required",
+      "relationship_note": "Check current qualification transition timelines and subject syllabuses before assigning a cohort."
+    },
+    {
+      "id": "cam-lower",
+      "name": "Cambridge Lower Secondary",
+      "short_name": "Lower Secondary",
+      "record_type": "programme",
+      "scope": "international",
+      "country_code": null,
+      "jurisdiction": null,
+      "education_system_id": "intl-cam",
+      "awarding_body": "Cambridge International Education",
+      "authority_ids": [],
+      "local_stage": "Lower Secondary programme stages",
+      "internal_target_bands": [
+        "EQ_G8",
+        "EQ_G9"
+      ],
+      "official_website": "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-lower-secondary/",
+      "verification_status": "research_required",
+      "relationship_note": "International programme stage, not a national leaving qualification. Stage and age placement vary by school."
+    },
+    {
+      "id": "cam-igcse",
+      "name": "Cambridge International General Certificate of Secondary Education",
+      "short_name": "IGCSE",
+      "record_type": "school_qualification",
+      "scope": "international",
+      "country_code": null,
+      "jurisdiction": null,
+      "education_system_id": "intl-cam",
+      "awarding_body": "Cambridge International Education",
+      "authority_ids": [],
+      "local_stage": "Upper secondary",
+      "internal_target_bands": [
+        "EQ_G9",
+        "EQ_G10",
+        "EQ_G11"
+      ],
+      "official_website": "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-upper-secondary/",
+      "verification_status": "research_required",
+      "relationship_note": "International qualification. Each subject syllabus code and examination session must be versioned."
+    },
+    {
+      "id": "cam-alevel",
+      "name": "Cambridge International AS & A Level",
+      "short_name": "International AS & A Level",
+      "record_type": "school_qualification",
+      "scope": "international",
+      "country_code": null,
+      "jurisdiction": null,
+      "education_system_id": "intl-cam",
+      "awarding_body": "Cambridge International Education",
+      "authority_ids": [],
+      "local_stage": "Advanced secondary",
+      "internal_target_bands": [
+        "EQ_G11",
+        "EQ_G12",
+        "EQ_G13"
+      ],
+      "official_website": "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-advanced/",
+      "verification_status": "research_required",
+      "relationship_note": "International qualification. AS and A Level structures and subject syllabuses are versioned."
+    },
+    {
+      "id": "ib-myp",
+      "name": "IB Middle Years Programme",
+      "short_name": "MYP",
+      "record_type": "programme",
+      "scope": "international",
+      "country_code": null,
+      "jurisdiction": null,
+      "education_system_id": "intl-ib",
+      "awarding_body": "International Baccalaureate",
+      "authority_ids": [],
+      "local_stage": "Middle Years Programme",
+      "internal_target_bands": [
+        "EQ_G8",
+        "EQ_G9",
+        "EQ_G10"
+      ],
+      "official_website": "https://www.ibo.org/programmes/middle-years-programme/",
+      "verification_status": "research_required",
+      "relationship_note": "Programme framework, not a national grade equivalency or school-leaving certificate."
+    },
+    {
+      "id": "ib-dp",
+      "name": "IB Diploma Programme",
+      "short_name": "DP",
+      "record_type": "school_qualification",
+      "scope": "international",
+      "country_code": null,
+      "jurisdiction": null,
+      "education_system_id": "intl-ib",
+      "awarding_body": "International Baccalaureate",
+      "authority_ids": [],
+      "local_stage": "Diploma Programme",
+      "internal_target_bands": [
+        "EQ_G11",
+        "EQ_G12"
+      ],
+      "official_website": "https://www.ibo.org/programmes/diploma-programme/",
+      "verification_status": "research_required",
+      "relationship_note": "International programme. Subject guides and assessment components require versioned source records."
+    },
+    {
+      "id": "ib-cp",
+      "name": "IB Career-related Programme",
+      "short_name": "CP",
+      "record_type": "programme",
+      "scope": "international",
+      "country_code": null,
+      "jurisdiction": null,
+      "education_system_id": "intl-ib",
+      "awarding_body": "International Baccalaureate",
+      "authority_ids": [],
+      "local_stage": "Career-related Programme",
+      "internal_target_bands": [
+        "EQ_G11",
+        "EQ_G12"
+      ],
+      "official_website": "https://www.ibo.org/programmes/career-related-programme/",
+      "verification_status": "research_required",
+      "relationship_note": "Programme framework combining IB components with career-related study; not a single national qualification."
+    }
+  ]
+}
