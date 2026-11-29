@@ -51,3 +51,16 @@ Work in progress. Features and curriculum coverage may change as development con
 
 - [Learning content library template](./curriculum/learning-content-library.json)
 - [Learning content schema](./curriculum/learning-content.schema.json)
+- [Assessment Studio](./assessments.html)
+- [Assessment catalogue template](./curriculum/assessment-library.json)
+- [Assessment catalogue JSON schema](./curriculum/assessment-library.schema.json)
+- [Assessment validator](./curriculum/validate-assessments.mjs)
+- [Assessment database blueprint](./database/assessment-schema.sql)
+
+
+## Assessment Engine
+The [Assessment Studio](./assessments.html) is the public-facing catalogue shell. The assessment library is intentionally empty until questions can be linked to verified syllabus versions and approved learning objectives. The public JSON catalogue contains prompts and options only. Correct answers, accepted responses, explanations and marking rubrics belong in private server-side storage, never in this repository.
+
+The [assessment JSON schema](./curriculum/assessment-library.schema.json) defines question and assessment records. Run `node curriculum/validate-assessments.mjs` to check structural references and publication gates. The validator does not certify factual correctness, fairness, accessibility or marking quality.
+
+The additive [assessment database blueprint](./database/assessment-schema.sql) is designed to run only after `database/schema.sql` in a dedicated StudySpark Supabase project. It separates public question metadata from private answer keys, keeps learner attempts and mastery private, and restricts learner reads to their own records. Attempt creation, attempt-limit enforcement, submission, grading, feedback release and mastery updates require a trusted server workflow. Parent and teacher access is intentionally not granted until relationship, consent and classroom authorization policies are implemented. Neither SQL file has been deployed.
