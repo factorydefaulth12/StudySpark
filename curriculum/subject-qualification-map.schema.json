@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "StudySpark Subject Qualification Map",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "directory_status",
+    "note",
+    "mapping_rules",
+    "records"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "directory_status": {
+      "const": "candidate_subject_mappings_not_verified"
+    },
+    "note": {
+      "type": "string"
+    },
+    "mapping_rules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "qualification_id",
+          "qualification_label",
+          "official_source_url",
+          "verification_status",
+          "scope_note",
+          "subject_mappings"
+        ],
+        "properties": {
+          "qualification_id": {
+            "type": "string"
+          },
+          "qualification_label": {
+            "type": "string"
+          },
+          "official_source_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "verification_status": {
+            "const": "research_required"
+          },
+          "scope_note": {
+            "type": "string"
+          },
+          "subject_mappings": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "local_subject_title",
+                "canonical_concept_ids",
+                "mapping_status",
+                "source_status"
+              ],
+              "properties": {
+                "local_subject_title": {
+                  "type": "string"
+                },
+                "canonical_concept_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                },
+                "mapping_status": {
+                  "const": "research_required"
+                },
+                "source_status": {
+                  "const": "official_syllabus_not_yet_attached"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
