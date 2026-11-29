@@ -16,6 +16,16 @@ create table if not exists public.education_authorities (
  authority_type text not null check (authority_type in ('national','state','province','territory','regional','international','awarding_body','other')),
  official_website text, notes text, created_at timestamptz not null default now(), updated_at timestamptz not null default now()
 );
+-- Authority hierarchy and review metadata. Safe to run against the original foundation schema.
+alter table public.education_authorities
+ add column if not exists parent_authority_id uuid references public.education_authorities(id) on delete restrict,
+ add column if not exists authority_code text,
+ add column if not exists verification_status text not null default 'research_required',
+ add column if not exists effective_from date,
+ add column if not exists effective_to date;
+create index if not exists education_authorities_parent_idx on public.education_authorities(parent_authority_id);
+create index if not exists education_authorities_verification_idx on public.education_authorities(verification_status);
+
 create table if not exists public.education_systems (
  id uuid primary key default gen_random_uuid(),
  country_id uuid references public.countries(id) on delete restrict,
