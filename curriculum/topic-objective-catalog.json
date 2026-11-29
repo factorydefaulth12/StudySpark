@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "catalogue_status": "awaiting_verified_syllabus_content",
+  "note": "Empty topic and learning-objective catalogue. Add records only after a syllabus version has been sourced, its usage rights reviewed, and its content checked. Do not copy restricted syllabus text into this public repository.",
+  "records": [],
+  "field_guidance": {
+    "topic_type": [
+      "topic",
+      "subtopic",
+      "unit",
+      "strand"
+    ],
+    "cognitive_level": [
+      "remember",
+      "understand",
+      "apply",
+      "analyse",
+      "evaluate",
+      "create",
+      "other"
+    ],
+    "difficulty_band": [
+      "introductory",
+      "developing",
+      "proficient",
+      "advanced",
+      "not_set"
+    ],
+    "objective_type": [
+      "knowledge",
+      "skill",
+      "understanding",
+      "application",
+      "investigation",
+      "other"
+    ],
+    "prerequisite_rule": "Prerequisite links must point to a different objective in the same or an explicitly approved learning pathway. Review for circular dependencies."
+  }
+}
