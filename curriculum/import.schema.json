@@ -210,6 +210,9 @@
       },
       "anyOf": [
         {
+          "required": [
+            "learning_objectives"
+          ],
           "properties": {
             "learning_objectives": {
               "minItems": 1
@@ -217,6 +220,9 @@
           }
         },
         {
+          "required": [
+            "children"
+          ],
           "properties": {
             "children": {
               "minItems": 1
