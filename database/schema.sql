@@ -62,6 +62,17 @@ create table if not exists public.qualifications (
  coverage_status text not null default 'planned' check (coverage_status in ('not_started','planned','research_required','in_collection','in_review','verified','archived')),
  created_at timestamptz not null default now(), updated_at timestamptz not null default now()
 );
+-- Qualification metadata and pathway relationships. Idempotent additions to the foundation schema.
+alter table public.qualifications
+ add column if not exists scope text not null default 'national' check (scope in ('national','subnational','international')),
+ add column if not exists jurisdiction_name text,
+ add column if not exists official_website text,
+ add column if not exists verification_status text not null default 'research_required' check (verification_status in ('research_required','in_review','verified','archived')),
+ add column if not exists local_stage_description text,
+ add column if not exists relationship_note text;
+create index if not exists qualifications_scope_idx on public.qualifications(scope);
+create index if not exists qualifications_verification_idx on public.qualifications(verification_status);
+
 create table if not exists public.subjects (
  id uuid primary key default gen_random_uuid(), canonical_key text not null unique,
  canonical_name text not null, description text,
