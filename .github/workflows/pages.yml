@@ -15,8 +15,26 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validate curriculum JSON files
+        run: |
+          node --input-type=module -e "import fs from 'node:fs'; for (const f of fs.readdirSync('curriculum').filter(x => x.endsWith('.json'))) JSON.parse(fs.readFileSync('curriculum/' + f, 'utf8')); console.log('Curriculum JSON files parse successfully.');"
+      - name: Check curriculum JavaScript syntax
+        run: |
+          for file in curriculum/*.mjs; do node --check "$file"; done
+      - name: Validate learning content references and publication rules
+        run: node curriculum/validate-learning-content.mjs
   build:
     runs-on: ubuntu-latest
+    needs: validate
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
