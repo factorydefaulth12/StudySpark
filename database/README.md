@@ -27,3 +27,10 @@ The schema contains public curriculum catalogue records only. It does not yet cr
 5. Add migration history and automated RLS tests before treating this as production-ready.
 
 Do not connect the static explorer to this schema until the project URL and publishable key are configured and the schema has been verified.
+
+
+## Education authority hierarchy
+
+The education_authorities table supports parent-child authority relationships through parent_authority_id. This allows a national body to have state, province, territory or regional authority records beneath it without flattening them into one national curriculum. Authority records also have an optional authority_code, verification_status and effective-date fields. These fields are metadata only; they do not verify a record automatically.
+
+The starter authority directory in curriculum/authority-directory.json is static planning data and has not been imported into a database. Review the schema and source details before creating records. Keep international programme providers separate from country authorities.
