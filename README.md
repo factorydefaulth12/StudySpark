@@ -42,3 +42,6 @@ The repository's Pages workflow publishes the repository root. After a commit, c
 
 ## Project status
 Work in progress. Features and curriculum coverage may change as development continues.
+
+- [Syllabus version planning register](./curriculum/syllabus-version-register.json)
+- [Syllabus version register schema](./curriculum/syllabus-version.schema.json)
