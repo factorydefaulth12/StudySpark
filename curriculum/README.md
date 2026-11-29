@@ -98,3 +98,10 @@ The [subject-taxonomy.json](./subject-taxonomy.json) file provides a curriculum-
 The Global Curriculum Explorer reads this JSON file to power its searchable Subject Explorer. Canonical concepts are not the same thing as local school subject names: a local subject may map to several concepts, and a concept may appear under different local titles. Add a country, authority, qualification, grade or syllabus mapping only when a specific source and syllabus version support it. The current taxonomy contains no verified country-to-subject mappings.
 
 When extending the taxonomy, use stable lowercase IDs, avoid duplicate concepts, document meaningful scope changes, and preserve the distinction between a broad subject family and a specific curriculum offering.
+
+
+## Country and authority directory
+
+The [authority-directory.json](./authority-directory.json) file is a starter set of country and education-authority profiles, with a companion [JSON schema](./authority-directory.schema.json). It is intentionally not a complete list of countries or authorities. The initial profiles demonstrate how one country can have multiple bodies with different roles, and how international programme providers must remain separate from countries.
+
+The Global Curriculum Explorer reads this file to power its searchable authority directory. All entries are marked research required. Official websites are starting points for source collection, not proof that a mandate, jurisdiction, or syllabus mapping has been verified. Add subnational authorities as separate records where education is decentralised. Never infer that a national body controls every local curriculum.
