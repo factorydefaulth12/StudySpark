@@ -27,6 +27,8 @@ jobs:
       - name: Validate curriculum JSON files
         run: |
           node --input-type=module -e "import fs from 'node:fs'; for (const f of fs.readdirSync('curriculum').filter(x => x.endsWith('.json'))) JSON.parse(fs.readFileSync('curriculum/' + f, 'utf8')); console.log('Curriculum JSON files parse successfully.');"
+      - name: Check Spark AI function JavaScript syntax
+        run: node --check functions/index.js
       - name: Check curriculum JavaScript syntax
         run: |
           for file in curriculum/*.mjs; do node --check "$file"; done
