@@ -48,3 +48,6 @@ Work in progress. Features and curriculum coverage may change as development con
 
 - [Topic and learning objective catalogue](./curriculum/topic-objective-catalog.json)
 - [Topic and learning objective schema](./curriculum/topic-objective.schema.json)
+
+- [Learning content library template](./curriculum/learning-content-library.json)
+- [Learning content schema](./curriculum/learning-content.schema.json)
