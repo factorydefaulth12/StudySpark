@@ -105,3 +105,10 @@ When extending the taxonomy, use stable lowercase IDs, avoid duplicate concepts,
 The [authority-directory.json](./authority-directory.json) file is a starter set of country and education-authority profiles, with a companion [JSON schema](./authority-directory.schema.json). It is intentionally not a complete list of countries or authorities. The initial profiles demonstrate how one country can have multiple bodies with different roles, and how international programme providers must remain separate from countries.
 
 The Global Curriculum Explorer reads this file to power its searchable authority directory. All entries are marked research required. Official websites are starting points for source collection, not proof that a mandate, jurisdiction, or syllabus mapping has been verified. Add subnational authorities as separate records where education is decentralised. Never infer that a national body controls every local curriculum.
+
+
+## Qualification and examination directory
+
+The [qualification-directory.json](./qualification-directory.json) file and its [JSON schema](./qualification-directory.schema.json) provide a starter register of school-leaving qualifications, examinations, programmes and vocational pathways. It deliberately distinguishes record types and keeps country, jurisdiction, education-system, awarding-body and responsible-authority references separate. International programmes are not treated as countries.
+
+The explorer reads this file in the Qualification and Examination Directory section. Records are research required, not verified claims about current eligibility or syllabus coverage. In particular, reforms and transition cohorts (including Kenya and Singapore), decentralised systems, and state-specific pathways must be checked against dated official publications. EQ_G8–EQ_G13 labels are internal navigation tags only.
