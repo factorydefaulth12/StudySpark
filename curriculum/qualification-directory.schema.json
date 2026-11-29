@@ -1,0 +1,140 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "StudySpark Qualification Directory",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "directory_status",
+    "note",
+    "records"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "directory_status": {
+      "const": "starter_qualification_directory_not_verified"
+    },
+    "note": {
+      "type": "string",
+      "minLength": 20
+    },
+    "records": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "short_name",
+          "record_type",
+          "scope",
+          "country_code",
+          "jurisdiction",
+          "education_system_id",
+          "awarding_body",
+          "authority_ids",
+          "local_stage",
+          "internal_target_bands",
+          "official_website",
+          "verification_status",
+          "relationship_note"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 2
+          },
+          "short_name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "record_type": {
+            "enum": [
+              "school_leaving",
+              "school_qualification",
+              "assessment",
+              "programme",
+              "vocational",
+              "pathway"
+            ]
+          },
+          "scope": {
+            "enum": [
+              "national",
+              "subnational",
+              "international"
+            ]
+          },
+          "country_code": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[A-Z]{2}$"
+          },
+          "jurisdiction": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "education_system_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "awarding_body": {
+            "type": "string",
+            "minLength": 2
+          },
+          "authority_ids": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string"
+            }
+          },
+          "local_stage": {
+            "type": "string",
+            "minLength": 2
+          },
+          "internal_target_bands": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "enum": [
+                "EQ_G8",
+                "EQ_G9",
+                "EQ_G10",
+                "EQ_G11",
+                "EQ_G12",
+                "EQ_G13"
+              ]
+            }
+          },
+          "official_website": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "verification_status": {
+            "const": "research_required"
+          },
+          "relationship_note": {
+            "type": "string",
+            "minLength": 10
+          }
+        }
+      }
+    }
+  }
+}
