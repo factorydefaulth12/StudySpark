@@ -323,9 +323,6 @@
         "id",
         "prompt",
         "options",
-        "correct_option_ids",
-        "answer_text",
-        "explanation",
         "source_reference_ids"
       ],
       "properties": {
@@ -355,25 +352,6 @@
               }
             }
           }
-        },
-        "correct_option_ids": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
-          "uniqueItems": true
-        },
-        "answer_text": {
-          "type": [
-            "string",
-            "null"
-          ]
-        },
-        "explanation": {
-          "type": [
-            "string",
-            "null"
-          ]
         },
         "source_reference_ids": {
           "type": "array",
