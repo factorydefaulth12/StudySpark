@@ -20,11 +20,16 @@ StudySpark is an interactive study platform for students, with SAT-style practic
 - [Database architecture and setup notes](./database/README.md)
 - [Curriculum database schema (review before applying)](./database/schema.sql)
 - [Database verification queries](./database/verification.sql)
+- [Firebase backend and Spark AI setup](./backend/FIREBASE_SETUP.md)
+- [Spark AI Cloud Function](./functions/index.js)
 
 ## Global curriculum direction
 StudySpark is being designed for learners aged **13–19**, with internal navigation bands EQ_G8–EQ_G13. These are not official cross-country grade equivalencies. Local grade/year names and qualifications remain authoritative.
 
 The curriculum explorer is a **foundation preview**. Its sample directory entries are marked planned or research required. They are not a complete global syllabus collection and must not be presented as verified curricula.
+
+## Firebase and Spark AI foundation
+A Firebase backend scaffold and server-side Spark AI callable function are now in the repository. They are not deployed or connected to a Firebase project yet. Firestore rules deny all direct client access by default. Spark AI requires Firebase Authentication, an active server-provisioned learner profile, App Check and a server-side OpenAI API secret. See the [Firebase setup guide](./backend/FIREBASE_SETUP.md) before configuring any live services.
 
 ## Existing prototype
 Open index.html in a modern browser. The current study tools are a static, browser-based prototype. Notes, cards, tasks and practice progress are stored locally in that browser and do not automatically sync across devices.
