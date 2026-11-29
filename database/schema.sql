@@ -114,6 +114,19 @@ create table if not exists public.syllabus_versions (
  check (effective_to is null or effective_from is null or effective_to >= effective_from),
  unique (qualification_id, subject_id, version_label)
 );
+
+-- Syllabus version evidence fields. These are nullable until official documents are checked.
+alter table public.syllabus_versions
+ add column if not exists qualification_subject_mapping_id uuid references public.qualification_subject_mappings(id) on delete set null,
+ add column if not exists examination_year integer check (examination_year is null or examination_year between 2000 and 2100),
+ add column if not exists source_document_title text,
+ add column if not exists source_publication_date date,
+ add column if not exists official_source_url text,
+ add column if not exists verification_status text not null default 'research_required'
+   check (verification_status in ('research_required','in_review','verified','archived'));
+create index if not exists syllabus_mapping_link_idx on public.syllabus_versions(qualification_subject_mapping_id);
+create index if not exists syllabus_verification_idx on public.syllabus_versions(verification_status);
+
 create table if not exists public.curriculum_topics (
  id uuid primary key default gen_random_uuid(),
  syllabus_version_id uuid not null references public.syllabus_versions(id) on delete cascade,
