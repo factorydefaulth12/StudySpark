@@ -78,6 +78,30 @@ create table if not exists public.subjects (
  canonical_name text not null, description text,
  created_at timestamptz not null default now(), updated_at timestamptz not null default now()
 );
+-- Connect qualification-local subject titles to canonical subject concepts.
+-- Insert one row per canonical concept; preserve source and review status.
+create table if not exists public.qualification_subject_mappings (
+ id uuid primary key default gen_random_uuid(),
+ qualification_id uuid not null references public.qualifications(id) on delete cascade,
+ subject_id uuid not null references public.subjects(id) on delete restrict,
+ local_subject_name text not null,
+ syllabus_code text,
+ syllabus_version_label text,
+ academic_year text,
+ source_url text,
+ mapping_status text not null default 'research_required' check (mapping_status in ('research_required','in_review','verified','archived')),
+ effective_from date,
+ effective_to date,
+ reviewer_note text,
+ created_at timestamptz not null default now(),
+ updated_at timestamptz not null default now(),
+ check (effective_to is null or effective_from is null or effective_to >= effective_from),
+ unique (qualification_id, subject_id, local_subject_name, syllabus_version_label)
+);
+create index if not exists qualification_subject_mappings_qualification_idx on public.qualification_subject_mappings(qualification_id);
+create index if not exists qualification_subject_mappings_subject_idx on public.qualification_subject_mappings(subject_id);
+create index if not exists qualification_subject_mappings_status_idx on public.qualification_subject_mappings(mapping_status);
+
 create table if not exists public.syllabus_versions (
  id uuid primary key default gen_random_uuid(),
  qualification_id uuid not null references public.qualifications(id) on delete cascade,
