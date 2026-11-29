@@ -56,3 +56,6 @@ node curriculum/validate-learning-content.mjs
 ```
 
 The validator checks references to existing verified objectives, lesson structure, unique identifiers, source declarations, HTTPS citations, and answer-option references. It is a structural check only. Human review must still assess accuracy, age suitability, accessibility and legal rights.
+
+
+**Answer-key security:** Public learning-content records contain prompts and options only. Correct options, model answers and grading explanations belong in the private content_activity_answer_keys database table. Never commit answer keys to the public GitHub Pages repository. A trusted server-side grading workflow is required before answer keys can be used in live assessments.
