@@ -179,11 +179,10 @@ create policy "Public read assessment objectives" on public.assessment_objective
 
 -- Learners can create and read only their own attempts. No client UPDATE/DELETE grants:
 -- submission, grading, feedback release and mastery updates belong to a trusted server workflow.
-grant select,insert on public.student_assessment_attempts to authenticated;
+grant select on public.student_assessment_attempts to authenticated;
 create policy "Students read own assessment attempts" on public.student_assessment_attempts
  for select to authenticated using ((select auth.uid())=student_id);
-create policy "Students create own assessment attempts" on public.student_assessment_attempts
- for insert to authenticated with check ((select auth.uid())=student_id and status='in_progress' and score is null and graded_at is null);
+-- Attempt creation and attempt-limit enforcement are server-side only. No client INSERT/UPDATE/DELETE.
 
 grant select,insert on public.student_assessment_responses to authenticated;
 create policy "Students read own assessment responses" on public.student_assessment_responses
@@ -193,6 +192,10 @@ create policy "Students read own assessment responses" on public.student_assessm
 create policy "Students add responses to own in-progress attempts" on public.student_assessment_responses
  for insert to authenticated with check (
   awarded_points is null and feedback is null
-  and exists(select 1 from public.student_assessment_attempts a where a.id=attempt_id and a.student_id=(select auth.uid()) and a.status='in_progress')
+  and exists(
+   select 1 from public.student_assessment_attempts a
+   join public.assessment_items i on i.assessment_id=a.assessment_id and i.question_id=student_assessment_responses.question_id
+   where a.id=attempt_id and a.student_id=(select auth.uid()) and a.status='in_progress'
+  )
  );
 -- No client access to answer keys or mastery records.
