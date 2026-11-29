@@ -39,3 +39,9 @@ A syllabus version has its own lifecycle: `draft` → `in_review` → `approved`
 
 ## Validation
 The script checks required fields, allowed statuses, identifiers, dates, source URLs, source rights notes, and duplicate record/topic/objective IDs. It does not verify that a source is official, current, legally reusable, or factually correct. Human review remains mandatory.
+
+
+## Nested topic and objective imports
+Topics may contain child topics, allowing strands, units, topics and subtopics to be represented as a tree. Each topic can carry a topic type, sequence number and canonical concept IDs. Learning objectives may include an objective type, cognitive level, difficulty band, sequence number, prerequisite IDs and source-reference IDs. Optional source IDs let an objective cite a specific source in the same import record.
+
+The validator checks duplicate topic/objective IDs across the full nested record, confirms prerequisite references exist within that syllabus record, rejects circular prerequisite chains, and checks that objective source references point to declared sources. A topic must contain at least one objective or at least one child topic. These structural checks do not certify the correctness of the learning content.
