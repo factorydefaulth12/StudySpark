@@ -1,0 +1,150 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "StudySpark Authority Directory",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "directory_status",
+    "country_code_standard",
+    "note",
+    "countries",
+    "international_programmes"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "directory_status": {
+      "const": "starter_authority_directory_not_verified"
+    },
+    "country_code_standard": {
+      "const": "ISO 3166-1 alpha-2"
+    },
+    "note": {
+      "type": "string"
+    },
+    "countries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "country_code",
+          "country_name",
+          "record_status",
+          "authorities",
+          "coverage_note"
+        ],
+        "properties": {
+          "country_code": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$"
+          },
+          "country_name": {
+            "type": "string"
+          },
+          "record_status": {
+            "enum": [
+              "planned",
+              "research_required",
+              "in_collection",
+              "in_review",
+              "verified",
+              "archived"
+            ]
+          },
+          "coverage_note": {
+            "type": "string"
+          },
+          "authorities": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "name",
+                "authority_type",
+                "official_website",
+                "verification_status"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9-]+$"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "authority_type": {
+                  "enum": [
+                    "national",
+                    "state",
+                    "province",
+                    "territory",
+                    "regional",
+                    "international",
+                    "awarding_body",
+                    "other"
+                  ]
+                },
+                "official_website": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "verification_status": {
+                  "enum": [
+                    "research_required",
+                    "in_review",
+                    "verified"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "international_programmes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "scope",
+          "record_status",
+          "official_website",
+          "note"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "scope": {
+            "const": "international"
+          },
+          "record_status": {
+            "enum": [
+              "planned",
+              "research_required",
+              "in_collection",
+              "in_review",
+              "verified",
+              "archived"
+            ]
+          },
+          "official_website": {
+            "type": "string",
+            "format": "uri"
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}
