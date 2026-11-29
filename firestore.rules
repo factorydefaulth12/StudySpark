@@ -1,0 +1,9 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Deny direct client access until collection-specific rules are reviewed.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
