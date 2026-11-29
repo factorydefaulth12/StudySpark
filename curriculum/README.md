@@ -138,3 +138,14 @@ All starter rows are research required and marked as lacking an attached officia
 - Prerequisite relationships must be checked for circular dependencies before publication. A prerequisite should not silently cross unrelated qualification pathways.
 - Public reads remain limited to records attached to published or archived syllabus versions. Review workflow and private editorial notes are not exposed.
 - Import only content supported by the relevant syllabus version and permitted source use. Summarise objectives in original wording when the source's copyright terms do not allow reproduction.
+
+
+## Learning Content Engine
+- `learning-content-library.json` is an intentionally empty content library template; `learning-content.schema.json` defines lessons, sections, activities and question records.
+- Lessons must link to one or more approved learning objectives and a specific syllabus version. Content records include content type, language, estimated time, difficulty, review state and source references.
+- Lesson sections support goals, explanations, worked examples, key ideas, misconceptions, guided steps, reflection and summaries.
+- Activities support short answers, multiple choice, matching, ordering, numeric responses, reflection, research and project tasks.
+- Accessibility metadata covers image alternatives, media transcripts and instructions that do not rely on colour alone.
+- SQL adds lessons, objective links, sections, activities, questions and source links. Public read policies require both a published/archived syllabus and published/archived lesson with original or properly licensed rights status.
+- No client write privileges are granted. Content authoring and approval require a future authenticated, server-side editorial workflow.
+- Do not republish restricted textbook, examination-board or syllabus text. Write original explanations and examples, cite sources, and retain rights evidence.
