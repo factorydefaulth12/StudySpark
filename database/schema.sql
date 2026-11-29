@@ -211,7 +211,77 @@ create table if not exists public.curriculum_objective_sources (
 );
 create index if not exists curriculum_objective_sources_source_idx on public.curriculum_objective_sources(source_id);
 
-\ncreate index if not exists education_authorities_country_idx on public.education_authorities(country_id);
+\n
+-- Learning content: original or licensed teaching materials linked to approved objectives.
+create table if not exists public.content_lessons (
+ id uuid primary key default gen_random_uuid(),
+ syllabus_version_id uuid not null references public.syllabus_versions(id) on delete cascade,
+ title text not null,
+ summary text,
+ content_type text not null check (content_type in ('lesson','worked_example','guided_practice','independent_practice','revision_summary','investigation','project')),
+ language_code text not null,
+ estimated_minutes integer check (estimated_minutes between 1 and 240),
+ difficulty_band text not null default 'not_set' check (difficulty_band in ('introductory','developing','proficient','advanced','not_set')),
+ publication_status text not null default 'draft' check (publication_status in ('draft','in_review','approved','published','archived')),
+ rights_status text not null default 'review_required' check (rights_status in ('original','open_licence','permission_granted','review_required','restricted')),
+ author_reference text,
+ reviewer_reference text,
+ reviewed_at timestamptz,
+ published_at timestamptz,
+ created_at timestamptz not null default now(),
+ updated_at timestamptz not null default now(),
+ check (publication_status not in ('published','archived') or rights_status in ('original','open_licence','permission_granted'))
+);
+create table if not exists public.content_lesson_objectives (
+ lesson_id uuid not null references public.content_lessons(id) on delete cascade,
+ objective_id uuid not null references public.learning_objectives(id) on delete restrict,
+ primary key (lesson_id, objective_id)
+);
+create table if not exists public.content_lesson_sections (
+ id uuid primary key default gen_random_uuid(),
+ lesson_id uuid not null references public.content_lessons(id) on delete cascade,
+ section_type text not null check (section_type in ('learning_goal','explanation','worked_example','key_idea','misconception','guided_step','reflection','summary')),
+ heading text not null,
+ body text not null,
+ sequence_number integer not null default 0 check (sequence_number >= 0),
+ media_alternative_text text,
+ created_at timestamptz not null default now()
+);
+create table if not exists public.content_activities (
+ id uuid primary key default gen_random_uuid(),
+ lesson_id uuid not null references public.content_lessons(id) on delete cascade,
+ activity_type text not null check (activity_type in ('short_answer','multiple_choice','matching','ordering','numeric_response','reflection','research_task','project_task')),
+ prompt text not null,
+ sequence_number integer not null default 0 check (sequence_number >= 0),
+ estimated_minutes integer check (estimated_minutes between 1 and 120),
+ response_guidance text,
+ created_at timestamptz not null default now()
+);
+create table if not exists public.content_activity_questions (
+ id uuid primary key default gen_random_uuid(),
+ activity_id uuid not null references public.content_activities(id) on delete cascade,
+ prompt text not null,
+ options jsonb not null default '[]'::jsonb check (jsonb_typeof(options) = 'array'),
+ correct_option_ids text[] not null default '{}',
+ answer_text text,
+ explanation text,
+ sequence_number integer not null default 0 check (sequence_number >= 0),
+ created_at timestamptz not null default now()
+);
+create table if not exists public.content_lesson_sources (
+ lesson_id uuid not null references public.content_lessons(id) on delete cascade,
+ source_id uuid not null references public.curriculum_sources(id) on delete restrict,
+ locator text,
+ citation_note text,
+ primary key (lesson_id, source_id)
+);
+create index if not exists content_lessons_syllabus_idx on public.content_lessons(syllabus_version_id, publication_status);
+create index if not exists content_lesson_objectives_objective_idx on public.content_lesson_objectives(objective_id);
+create index if not exists content_sections_order_idx on public.content_lesson_sections(lesson_id, sequence_number);
+create index if not exists content_activities_order_idx on public.content_activities(lesson_id, sequence_number);
+create index if not exists content_questions_order_idx on public.content_activity_questions(activity_id, sequence_number);
+
+create index if not exists education_authorities_country_idx on public.education_authorities(country_id);
 create index if not exists education_systems_country_idx on public.education_systems(country_id);
 create index if not exists education_systems_authority_idx on public.education_systems(authority_id);
 create index if not exists academic_levels_system_idx on public.academic_levels(education_system_id, sequence_number);
@@ -241,14 +311,24 @@ alter table public.curriculum_topics enable row level security;
 alter table public.learning_objectives enable row level security;
 alter table public.curriculum_sources enable row level security;
 alter table public.curriculum_reviews enable row level security;
-alter table public.curriculum_concept_mappings enable row level security;\nalter table public.objective_prerequisites enable row level security;\nalter table public.curriculum_objective_sources enable row level security;
+alter table public.curriculum_concept_mappings enable row level security;
+alter table public.objective_prerequisites enable row level security;
+alter table public.curriculum_objective_sources enable row level security;
+
+
+alter table public.content_lessons enable row level security;
+alter table public.content_lesson_objectives enable row level security;
+alter table public.content_lesson_sections enable row level security;
+alter table public.content_activities enable row level security;
+alter table public.content_activity_questions enable row level security;
+alter table public.content_lesson_sources enable row level security;
 
 revoke all on table public.countries, public.education_authorities, public.education_systems,
  public.academic_levels, public.awarding_bodies, public.qualifications, public.subjects,
  public.syllabus_versions, public.curriculum_topics, public.learning_objectives,
  public.curriculum_sources, public.curriculum_reviews, public.curriculum_concept_mappings,
  public.qualification_subject_mappings, public.objective_prerequisites,
- public.curriculum_objective_sources
+ public.curriculum_objective_sources, public.content_lessons, public.content_lesson_objectives, public.content_lesson_sections, public.content_activities, public.content_activity_questions, public.content_lesson_sources
 from anon, authenticated;
 
 grant select on table public.countries, public.education_authorities, public.education_systems,
@@ -256,7 +336,7 @@ grant select on table public.countries, public.education_authorities, public.edu
  public.syllabus_versions, public.curriculum_topics, public.learning_objectives,
  public.curriculum_sources, public.curriculum_concept_mappings,
  public.qualification_subject_mappings, public.objective_prerequisites,
- public.curriculum_objective_sources to anon, authenticated;
+ public.curriculum_objective_sources, public.content_lessons, public.content_lesson_objectives, public.content_lesson_sections, public.content_activities, public.content_activity_questions, public.content_lesson_sources to anon, authenticated;
 
 create policy "Public read verified qualification subject mappings" on public.qualification_subject_mappings for select to anon, authenticated using (mapping_status = 'verified');
 create policy "Public read countries" on public.countries for select to anon, authenticated using (true);
@@ -292,4 +372,31 @@ create policy "Public read objective source links" on public.curriculum_objectiv
  exists (select 1 from public.learning_objectives lo join public.curriculum_topics t on t.id = lo.topic_id
  join public.syllabus_versions sv on sv.id = t.syllabus_version_id
  where lo.id = objective_id and sv.publication_status in ('published','archived'))
+);
+
+
+create policy "Public read published lessons" on public.content_lessons for select to anon, authenticated using (
+ publication_status in ('published','archived')
+ and rights_status in ('original','open_licence','permission_granted')
+ and exists (select 1 from public.syllabus_versions sv where sv.id = syllabus_version_id and sv.publication_status in ('published','archived'))
+);
+create policy "Public read lesson objective links" on public.content_lesson_objectives for select to anon, authenticated using (
+ exists (select 1 from public.content_lessons l join public.syllabus_versions sv on sv.id = l.syllabus_version_id
+ where l.id = lesson_id and l.publication_status in ('published','archived') and l.rights_status in ('original','open_licence','permission_granted') and sv.publication_status in ('published','archived'))
+);
+create policy "Public read lesson sections" on public.content_lesson_sections for select to anon, authenticated using (
+ exists (select 1 from public.content_lessons l join public.syllabus_versions sv on sv.id = l.syllabus_version_id
+ where l.id = lesson_id and l.publication_status in ('published','archived') and l.rights_status in ('original','open_licence','permission_granted') and sv.publication_status in ('published','archived'))
+);
+create policy "Public read lesson activities" on public.content_activities for select to anon, authenticated using (
+ exists (select 1 from public.content_lessons l join public.syllabus_versions sv on sv.id = l.syllabus_version_id
+ where l.id = lesson_id and l.publication_status in ('published','archived') and l.rights_status in ('original','open_licence','permission_granted') and sv.publication_status in ('published','archived'))
+);
+create policy "Public read activity questions" on public.content_activity_questions for select to anon, authenticated using (
+ exists (select 1 from public.content_activities a join public.content_lessons l on l.id = a.lesson_id join public.syllabus_versions sv on sv.id = l.syllabus_version_id
+ where a.id = activity_id and l.publication_status in ('published','archived') and l.rights_status in ('original','open_licence','permission_granted') and sv.publication_status in ('published','archived'))
+);
+create policy "Public read lesson source links" on public.content_lesson_sources for select to anon, authenticated using (
+ exists (select 1 from public.content_lessons l join public.syllabus_versions sv on sv.id = l.syllabus_version_id
+ where l.id = lesson_id and l.publication_status in ('published','archived') and l.rights_status in ('original','open_licence','permission_granted') and sv.publication_status in ('published','archived'))
 );
