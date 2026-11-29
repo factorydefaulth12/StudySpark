@@ -10,6 +10,8 @@ StudySpark is an interactive study platform for students, with SAT-style practic
 - [Global Curriculum Engine architecture](./curriculum/README.md)
 - [Starter curriculum catalogue data](./curriculum/catalog.json)
 - [Global subject taxonomy](./curriculum/subject-taxonomy.json)
+- [Country and education authority directory](./curriculum/authority-directory.json)
+- [Authority directory JSON schema](./curriculum/authority-directory.schema.json)
 - [Subject taxonomy JSON schema](./curriculum/subject-taxonomy.schema.json)
 - [Curriculum import guide](./curriculum/IMPORT_GUIDE.md)
 - [Empty curriculum import template](./curriculum/import-template.json)
