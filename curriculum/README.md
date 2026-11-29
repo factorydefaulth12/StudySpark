@@ -128,3 +128,13 @@ All starter rows are research required and marked as lacking an attached officia
 - The explorer displays missing evidence as "Not yet verified". It does not invent topic lists or learning objectives.
 - The existing `syllabus_versions`, `curriculum_topics`, `learning_objectives` and `curriculum_sources` tables provide the normalized database structure. The schema adds nullable source/version evidence fields and an optional link to the qualification-local subject mapping.
 - A version must be reviewed against the exact qualification, subject, examination session and document. Historical versions should remain distinct so earlier learner progress is not silently reinterpreted.
+
+
+## Topic and Learning Objective Engine
+- `topic-objective-catalog.json` is an intentionally empty structured catalogue. It is not populated with invented or generic syllabus content.
+- `topic-objective.schema.json` defines syllabus-linked topic trees and objective metadata.
+- Topic hierarchy supports strands, units, topics and subtopics. Learning objectives carry an objective type, cognitive level, difficulty band, sequence, prerequisite IDs and source-reference IDs.
+- The SQL foundation extends topics and objectives with codes and learning metadata, adds objective prerequisite relationships and links objective records to citation records.
+- Prerequisite relationships must be checked for circular dependencies before publication. A prerequisite should not silently cross unrelated qualification pathways.
+- Public reads remain limited to records attached to published or archived syllabus versions. Review workflow and private editorial notes are not exposed.
+- Import only content supported by the relevant syllabus version and permitted source use. Summarise objectives in original wording when the source's copyright terms do not allow reproduction.
