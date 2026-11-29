@@ -38,3 +38,7 @@ The starter authority directory in curriculum/authority-directory.json is static
 ## Syllabus version metadata
 
 The syllabus_versions table includes nullable fields for the qualification-local subject mapping, examination year, official source URL, source document title, publication date and verification status. These fields are not evidence by themselves. Public syllabus content remains gated by publication_status, and only appropriately reviewed versions should be published. The static planning register contains placeholders only and is not imported into the database.
+
+## Topic and objective structure
+
+The curriculum_topics table supports parent-child topic trees, topic codes, topic types, canonical concept keys and difficulty bands. learning_objectives supports objective codes, objective types, difficulty bands, estimated study time and performance criteria. objective_prerequisites stores explicit prerequisite links; curriculum_objective_sources links an objective to citation metadata. Prerequisite cycles must be rejected by the import/review workflow. RLS only exposes prerequisite links when both objectives belong to published or archived syllabus versions, and objective-source links only when the objective's syllabus is published or archived.
