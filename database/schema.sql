@@ -211,7 +211,8 @@ create table if not exists public.curriculum_objective_sources (
 );
 create index if not exists curriculum_objective_sources_source_idx on public.curriculum_objective_sources(source_id);
 
-\n
+
+
 -- Learning content: original or licensed teaching materials linked to approved objectives.
 create table if not exists public.content_lessons (
  id uuid primary key default gen_random_uuid(),
