@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "catalogue_status": "awaiting_verified_syllabus_objectives",
+  "note": "Empty public assessment catalogue. Prompts may be published only after review. Correct answers, marking keys, rubrics reserved for trusted server storage and must never be added here.",
+  "records": [],
+  "question_types": ["single_choice", "multiple_select", "short_answer", "numeric_response", "matching", "ordering", "extended_response", "research_task", "project_task"],
+  "assessment_types": ["diagnostic", "practice_quiz", "topic_test", "revision_test", "mock_exam", "teacher_assigned"],
+  "field_guidance": {
+    "syllabus_record_id": "Must identify a specific versioned syllabus subject record.",
+    "objective_ids": "Must point to verified learning objectives in the same syllabus record.",
+    "source_reference_ids": "Must point to sources declared on this question.",
+    "manual_marking": "Extended responses, research and project tasks require teacher or qualified human review unless a separately validated marking workflow exists.",
+    "answer_security": "Never store correct answers, answer explanations, grading rubrics or hidden scoring rules in this public file."
+  }
+}
