@@ -1,0 +1,842 @@
+{
+  "schema_version": "1.0.0",
+  "directory_status": "candidate_subject_mappings_not_verified",
+  "note": "Starter candidate mappings, not verified subject offerings or complete syllabus lists. Confirm each subject title, code, availability, syllabus version and examination year against dated official documents before approval.",
+  "mapping_rules": [
+    "Qualification IDs reference qualification-directory.json.",
+    "Canonical concept IDs reference subject-taxonomy.json.",
+    "Local subject titles remain distinct from canonical concepts.",
+    "One local subject can map to multiple canonical concepts.",
+    "Each mapping requires an official syllabus source and human review before verification."
+  ],
+  "records": [
+    {
+      "qualification_id": "ng-wassce",
+      "qualification_label": "WAEC WASSCE",
+      "official_source_url": "https://www.waecnigeria.org/",
+      "verification_status": "research_required",
+      "scope_note": "Candidate subjects only. Check the exact official syllabus and examination session before treating these as confirmed offerings.",
+      "subject_mappings": [
+        {
+          "local_subject_title": "English Language",
+          "canonical_concept_ids": [
+            "english-language"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Mathematics",
+          "canonical_concept_ids": [
+            "algebra",
+            "geometry",
+            "statistics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Biology",
+          "canonical_concept_ids": [
+            "biology"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Chemistry",
+          "canonical_concept_ids": [
+            "chemistry"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Physics",
+          "canonical_concept_ids": [
+            "physics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Agricultural Science",
+          "canonical_concept_ids": [
+            "agricultural-science"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Economics",
+          "canonical_concept_ids": [
+            "economics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Government",
+          "canonical_concept_ids": [
+            "government-politics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Literature-in-English",
+          "canonical_concept_ids": [
+            "literature"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Further Mathematics",
+          "canonical_concept_ids": [
+            "algebra",
+            "calculus",
+            "trigonometry"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        }
+      ]
+    },
+    {
+      "qualification_id": "ng-neco-ssce",
+      "qualification_label": "NECO SSCE",
+      "official_source_url": "https://neco.gov.ng/",
+      "verification_status": "research_required",
+      "scope_note": "Candidate subjects only. Check the exact official syllabus and examination session before treating these as confirmed offerings.",
+      "subject_mappings": [
+        {
+          "local_subject_title": "English Language",
+          "canonical_concept_ids": [
+            "english-language"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Mathematics",
+          "canonical_concept_ids": [
+            "algebra",
+            "geometry",
+            "statistics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Biology",
+          "canonical_concept_ids": [
+            "biology"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Chemistry",
+          "canonical_concept_ids": [
+            "chemistry"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Physics",
+          "canonical_concept_ids": [
+            "physics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Agricultural Science",
+          "canonical_concept_ids": [
+            "agricultural-science"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Economics",
+          "canonical_concept_ids": [
+            "economics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Government",
+          "canonical_concept_ids": [
+            "government-politics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        }
+      ]
+    },
+    {
+      "qualification_id": "eng-gcse",
+      "qualification_label": "GCSE England",
+      "official_source_url": "https://www.gov.uk/government/organisations/ofqual",
+      "verification_status": "research_required",
+      "scope_note": "Candidate subjects only. Check the exact official syllabus and examination session before treating these as confirmed offerings.",
+      "subject_mappings": [
+        {
+          "local_subject_title": "English Language",
+          "canonical_concept_ids": [
+            "english-language"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Mathematics",
+          "canonical_concept_ids": [
+            "algebra",
+            "geometry",
+            "statistics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Biology",
+          "canonical_concept_ids": [
+            "biology"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Chemistry",
+          "canonical_concept_ids": [
+            "chemistry"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Physics",
+          "canonical_concept_ids": [
+            "physics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Geography",
+          "canonical_concept_ids": [
+            "geography"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "History",
+          "canonical_concept_ids": [
+            "history"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Computer Science",
+          "canonical_concept_ids": [
+            "computer-science"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Art and Design",
+          "canonical_concept_ids": [
+            "art-design"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        }
+      ]
+    },
+    {
+      "qualification_id": "eng-a-level",
+      "qualification_label": "A level England",
+      "official_source_url": "https://www.gov.uk/government/organisations/ofqual",
+      "verification_status": "research_required",
+      "scope_note": "Candidate subjects only. Check the exact official syllabus and examination session before treating these as confirmed offerings.",
+      "subject_mappings": [
+        {
+          "local_subject_title": "Biology",
+          "canonical_concept_ids": [
+            "biology"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Chemistry",
+          "canonical_concept_ids": [
+            "chemistry"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Physics",
+          "canonical_concept_ids": [
+            "physics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Mathematics",
+          "canonical_concept_ids": [
+            "algebra",
+            "calculus",
+            "statistics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Further Mathematics",
+          "canonical_concept_ids": [
+            "algebra",
+            "calculus"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "English Literature",
+          "canonical_concept_ids": [
+            "literature"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Economics",
+          "canonical_concept_ids": [
+            "economics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Psychology",
+          "canonical_concept_ids": [
+            "psychology"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        }
+      ]
+    },
+    {
+      "qualification_id": "za-nsc",
+      "qualification_label": "National Senior Certificate",
+      "official_source_url": "https://www.education.gov.za/",
+      "verification_status": "research_required",
+      "scope_note": "Candidate subjects only. Check the exact official syllabus and examination session before treating these as confirmed offerings.",
+      "subject_mappings": [
+        {
+          "local_subject_title": "Home Language",
+          "canonical_concept_ids": [
+            "language-arts"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "First Additional Language",
+          "canonical_concept_ids": [
+            "additional-languages"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Mathematics",
+          "canonical_concept_ids": [
+            "algebra",
+            "geometry",
+            "statistics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Mathematical Literacy",
+          "canonical_concept_ids": [
+            "financial-mathematics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Life Sciences",
+          "canonical_concept_ids": [
+            "biology"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Physical Sciences",
+          "canonical_concept_ids": [
+            "physics",
+            "chemistry"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Geography",
+          "canonical_concept_ids": [
+            "geography"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "History",
+          "canonical_concept_ids": [
+            "history"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Accounting",
+          "canonical_concept_ids": [
+            "accounting"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Business Studies",
+          "canonical_concept_ids": [
+            "business-studies"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        }
+      ]
+    },
+    {
+      "qualification_id": "gh-wassce",
+      "qualification_label": "WASSCE Ghana",
+      "official_source_url": "https://waecgh.org/",
+      "verification_status": "research_required",
+      "scope_note": "Candidate subjects only. Check the exact official syllabus and examination session before treating these as confirmed offerings.",
+      "subject_mappings": [
+        {
+          "local_subject_title": "English Language",
+          "canonical_concept_ids": [
+            "english-language"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Core Mathematics",
+          "canonical_concept_ids": [
+            "algebra",
+            "geometry",
+            "statistics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Integrated Science",
+          "canonical_concept_ids": [
+            "scientific-method",
+            "biology",
+            "chemistry",
+            "physics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Social Studies",
+          "canonical_concept_ids": [
+            "social-studies"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Economics",
+          "canonical_concept_ids": [
+            "economics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Government",
+          "canonical_concept_ids": [
+            "government-politics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Biology",
+          "canonical_concept_ids": [
+            "biology"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Chemistry",
+          "canonical_concept_ids": [
+            "chemistry"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Physics",
+          "canonical_concept_ids": [
+            "physics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        }
+      ]
+    },
+    {
+      "qualification_id": "in-cbse-x",
+      "qualification_label": "CBSE Class X",
+      "official_source_url": "https://www.cbse.gov.in/",
+      "verification_status": "research_required",
+      "scope_note": "Candidate subjects only. Check the exact official syllabus and examination session before treating these as confirmed offerings.",
+      "subject_mappings": [
+        {
+          "local_subject_title": "English Language and Literature",
+          "canonical_concept_ids": [
+            "english-language",
+            "literature"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Mathematics",
+          "canonical_concept_ids": [
+            "algebra",
+            "geometry",
+            "statistics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Science",
+          "canonical_concept_ids": [
+            "scientific-method",
+            "biology",
+            "chemistry",
+            "physics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Social Science",
+          "canonical_concept_ids": [
+            "social-studies",
+            "history",
+            "geography",
+            "economics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        }
+      ]
+    },
+    {
+      "qualification_id": "in-cbse-xii",
+      "qualification_label": "CBSE Class XII",
+      "official_source_url": "https://www.cbse.gov.in/",
+      "verification_status": "research_required",
+      "scope_note": "Candidate subjects only. Check the exact official syllabus and examination session before treating these as confirmed offerings.",
+      "subject_mappings": [
+        {
+          "local_subject_title": "English Core",
+          "canonical_concept_ids": [
+            "english-language"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Mathematics",
+          "canonical_concept_ids": [
+            "algebra",
+            "calculus",
+            "statistics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Physics",
+          "canonical_concept_ids": [
+            "physics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Chemistry",
+          "canonical_concept_ids": [
+            "chemistry"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Biology",
+          "canonical_concept_ids": [
+            "biology"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Accountancy",
+          "canonical_concept_ids": [
+            "accounting"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Economics",
+          "canonical_concept_ids": [
+            "economics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Computer Science",
+          "canonical_concept_ids": [
+            "computer-science"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        }
+      ]
+    },
+    {
+      "qualification_id": "cam-igcse",
+      "qualification_label": "Cambridge IGCSE",
+      "official_source_url": "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-upper-secondary/",
+      "verification_status": "research_required",
+      "scope_note": "Candidate subjects only. Check the exact official syllabus and examination session before treating these as confirmed offerings.",
+      "subject_mappings": [
+        {
+          "local_subject_title": "English Language",
+          "canonical_concept_ids": [
+            "english-language"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Mathematics",
+          "canonical_concept_ids": [
+            "algebra",
+            "geometry",
+            "statistics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Biology",
+          "canonical_concept_ids": [
+            "biology"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Chemistry",
+          "canonical_concept_ids": [
+            "chemistry"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Physics",
+          "canonical_concept_ids": [
+            "physics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Geography",
+          "canonical_concept_ids": [
+            "geography"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "History",
+          "canonical_concept_ids": [
+            "history"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Computer Science",
+          "canonical_concept_ids": [
+            "computer-science"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        }
+      ]
+    },
+    {
+      "qualification_id": "cam-alevel",
+      "qualification_label": "Cambridge International AS & A Level",
+      "official_source_url": "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-advanced/",
+      "verification_status": "research_required",
+      "scope_note": "Candidate subjects only. Check the exact official syllabus and examination session before treating these as confirmed offerings.",
+      "subject_mappings": [
+        {
+          "local_subject_title": "Biology",
+          "canonical_concept_ids": [
+            "biology"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Chemistry",
+          "canonical_concept_ids": [
+            "chemistry"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Physics",
+          "canonical_concept_ids": [
+            "physics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Mathematics",
+          "canonical_concept_ids": [
+            "algebra",
+            "calculus"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Economics",
+          "canonical_concept_ids": [
+            "economics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Psychology",
+          "canonical_concept_ids": [
+            "psychology"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        }
+      ]
+    },
+    {
+      "qualification_id": "ib-dp",
+      "qualification_label": "IB Diploma Programme",
+      "official_source_url": "https://www.ibo.org/programmes/diploma-programme/",
+      "verification_status": "research_required",
+      "scope_note": "Candidate subjects only. Check the exact official syllabus and examination session before treating these as confirmed offerings.",
+      "subject_mappings": [
+        {
+          "local_subject_title": "Studies in Language and Literature",
+          "canonical_concept_ids": [
+            "literature"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Language Acquisition",
+          "canonical_concept_ids": [
+            "additional-languages"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Individuals and Societies",
+          "canonical_concept_ids": [
+            "social-studies",
+            "history",
+            "geography",
+            "economics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Sciences",
+          "canonical_concept_ids": [
+            "biology",
+            "chemistry",
+            "physics"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "Mathematics",
+          "canonical_concept_ids": [
+            "algebra",
+            "calculus"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        },
+        {
+          "local_subject_title": "The Arts",
+          "canonical_concept_ids": [
+            "visual-arts",
+            "music",
+            "drama-theatre"
+          ],
+          "mapping_status": "research_required",
+          "source_status": "official_syllabus_not_yet_attached"
+        }
+      ]
+    }
+  ]
+}
