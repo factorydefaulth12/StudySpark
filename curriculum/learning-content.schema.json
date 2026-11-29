@@ -1,0 +1,381 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "StudySpark Learning Content Library",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "catalogue_status",
+    "note",
+    "records",
+    "content_types",
+    "section_types",
+    "activity_types",
+    "field_guidance"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "catalogue_status": {
+      "enum": [
+        "awaiting_approved_learning_objectives",
+        "in_authoring",
+        "in_review",
+        "published"
+      ]
+    },
+    "note": {
+      "type": "string"
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/lesson"
+      }
+    },
+    "content_types": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "section_types": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "activity_types": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "field_guidance": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  },
+  "$defs": {
+    "lesson": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "syllabus_record_id",
+        "qualification_id",
+        "local_subject_title",
+        "objective_ids",
+        "title",
+        "content_type",
+        "estimated_minutes",
+        "difficulty_band",
+        "language",
+        "status",
+        "sections",
+        "activities",
+        "source_reference_ids",
+        "accessibility",
+        "review_note"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "syllabus_record_id": {
+          "type": "string"
+        },
+        "qualification_id": {
+          "type": "string"
+        },
+        "local_subject_title": {
+          "type": "string"
+        },
+        "objective_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "title": {
+          "type": "string",
+          "minLength": 3
+        },
+        "summary": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "content_type": {
+          "enum": [
+            "lesson",
+            "worked_example",
+            "guided_practice",
+            "independent_practice",
+            "revision_summary",
+            "investigation",
+            "project"
+          ]
+        },
+        "estimated_minutes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 240
+        },
+        "difficulty_band": {
+          "enum": [
+            "introductory",
+            "developing",
+            "proficient",
+            "advanced",
+            "not_set"
+          ]
+        },
+        "language": {
+          "type": "string",
+          "minLength": 2
+        },
+        "status": {
+          "enum": [
+            "draft",
+            "in_review",
+            "approved",
+            "published",
+            "archived"
+          ]
+        },
+        "sections": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/section"
+          },
+          "minItems": 1
+        },
+        "activities": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/activity"
+          }
+        },
+        "source_reference_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "accessibility": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "image_alternatives",
+            "media_transcripts",
+            "colour_independent_instructions"
+          ],
+          "properties": {
+            "image_alternatives": {
+              "type": "boolean"
+            },
+            "media_transcripts": {
+              "type": "boolean"
+            },
+            "colour_independent_instructions": {
+              "type": "boolean"
+            },
+            "notes": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "review_note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "section": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "section_type",
+        "heading",
+        "body",
+        "sequence_number",
+        "media_alternative_text"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "section_type": {
+          "enum": [
+            "learning_goal",
+            "explanation",
+            "worked_example",
+            "key_idea",
+            "misconception",
+            "guided_step",
+            "reflection",
+            "summary"
+          ]
+        },
+        "heading": {
+          "type": "string",
+          "minLength": 1
+        },
+        "body": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sequence_number": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "media_alternative_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "activity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "activity_type",
+        "prompt",
+        "sequence_number",
+        "estimated_minutes",
+        "response_guidance",
+        "questions"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "activity_type": {
+          "enum": [
+            "short_answer",
+            "multiple_choice",
+            "matching",
+            "ordering",
+            "numeric_response",
+            "reflection",
+            "research_task",
+            "project_task"
+          ]
+        },
+        "prompt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sequence_number": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "estimated_minutes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 120
+        },
+        "response_guidance": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "questions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/question"
+          }
+        }
+      }
+    },
+    "question": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "prompt",
+        "options",
+        "correct_option_ids",
+        "answer_text",
+        "explanation",
+        "source_reference_ids"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "prompt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "options": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "text"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "correct_option_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "answer_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "explanation": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_reference_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      }
+    }
+  }
+}
