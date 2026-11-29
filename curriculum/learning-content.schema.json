@@ -79,7 +79,8 @@
         "activities",
         "source_reference_ids",
         "accessibility",
-        "review_note"
+        "review_note",
+        "sources"
       ],
       "properties": {
         "id": {
@@ -202,6 +203,12 @@
             "string",
             "null"
           ]
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          }
         }
       }
     },
@@ -374,6 +381,62 @@
             "type": "string"
           },
           "uniqueItems": true
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "publisher",
+        "url",
+        "accessed_at",
+        "rights_note",
+        "licence_status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "publisher": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "publication_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "accessed_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "rights_note": {
+          "type": "string",
+          "minLength": 10
+        },
+        "licence_status": {
+          "enum": [
+            "original",
+            "open_licence",
+            "permission_granted",
+            "review_required",
+            "restricted",
+            "unknown"
+          ]
         }
       }
     }
