@@ -1,0 +1,1598 @@
+{
+  "schema_version": "1.0.0",
+  "register_status": "syllabus_versions_not_yet_verified",
+  "note": "This is a planning register derived from candidate subject mappings. It does not contain official syllabus versions, codes, examination years, topic lists or learning objectives. Those fields remain null until dated official documents are attached and reviewed.",
+  "records": [
+    {
+      "qualification_id": "ng-wassce",
+      "qualification_label": "WAEC WASSCE",
+      "official_source_url": "https://www.waecnigeria.org/",
+      "verification_status": "research_required",
+      "subjects": [
+        {
+          "local_subject_title": "English Language",
+          "canonical_concept_ids": [
+            "english-language"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Mathematics",
+          "canonical_concept_ids": [
+            "algebra",
+            "geometry",
+            "statistics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Biology",
+          "canonical_concept_ids": [
+            "biology"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Chemistry",
+          "canonical_concept_ids": [
+            "chemistry"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Physics",
+          "canonical_concept_ids": [
+            "physics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Agricultural Science",
+          "canonical_concept_ids": [
+            "agricultural-science"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Economics",
+          "canonical_concept_ids": [
+            "economics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Government",
+          "canonical_concept_ids": [
+            "government-politics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Literature-in-English",
+          "canonical_concept_ids": [
+            "literature"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Further Mathematics",
+          "canonical_concept_ids": [
+            "algebra",
+            "calculus",
+            "trigonometry"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        }
+      ]
+    },
+    {
+      "qualification_id": "ng-neco-ssce",
+      "qualification_label": "NECO SSCE",
+      "official_source_url": "https://neco.gov.ng/",
+      "verification_status": "research_required",
+      "subjects": [
+        {
+          "local_subject_title": "English Language",
+          "canonical_concept_ids": [
+            "english-language"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Mathematics",
+          "canonical_concept_ids": [
+            "algebra",
+            "geometry",
+            "statistics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Biology",
+          "canonical_concept_ids": [
+            "biology"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Chemistry",
+          "canonical_concept_ids": [
+            "chemistry"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Physics",
+          "canonical_concept_ids": [
+            "physics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Agricultural Science",
+          "canonical_concept_ids": [
+            "agricultural-science"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Economics",
+          "canonical_concept_ids": [
+            "economics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Government",
+          "canonical_concept_ids": [
+            "government-politics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        }
+      ]
+    },
+    {
+      "qualification_id": "eng-gcse",
+      "qualification_label": "GCSE England",
+      "official_source_url": "https://www.gov.uk/government/organisations/ofqual",
+      "verification_status": "research_required",
+      "subjects": [
+        {
+          "local_subject_title": "English Language",
+          "canonical_concept_ids": [
+            "english-language"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Mathematics",
+          "canonical_concept_ids": [
+            "algebra",
+            "geometry",
+            "statistics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Biology",
+          "canonical_concept_ids": [
+            "biology"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Chemistry",
+          "canonical_concept_ids": [
+            "chemistry"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Physics",
+          "canonical_concept_ids": [
+            "physics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Geography",
+          "canonical_concept_ids": [
+            "geography"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "History",
+          "canonical_concept_ids": [
+            "history"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Computer Science",
+          "canonical_concept_ids": [
+            "computer-science"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Art and Design",
+          "canonical_concept_ids": [
+            "art-design"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        }
+      ]
+    },
+    {
+      "qualification_id": "eng-a-level",
+      "qualification_label": "A level England",
+      "official_source_url": "https://www.gov.uk/government/organisations/ofqual",
+      "verification_status": "research_required",
+      "subjects": [
+        {
+          "local_subject_title": "Biology",
+          "canonical_concept_ids": [
+            "biology"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Chemistry",
+          "canonical_concept_ids": [
+            "chemistry"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Physics",
+          "canonical_concept_ids": [
+            "physics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Mathematics",
+          "canonical_concept_ids": [
+            "algebra",
+            "calculus",
+            "statistics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Further Mathematics",
+          "canonical_concept_ids": [
+            "algebra",
+            "calculus"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "English Literature",
+          "canonical_concept_ids": [
+            "literature"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Economics",
+          "canonical_concept_ids": [
+            "economics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Psychology",
+          "canonical_concept_ids": [
+            "psychology"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        }
+      ]
+    },
+    {
+      "qualification_id": "za-nsc",
+      "qualification_label": "National Senior Certificate",
+      "official_source_url": "https://www.education.gov.za/",
+      "verification_status": "research_required",
+      "subjects": [
+        {
+          "local_subject_title": "Home Language",
+          "canonical_concept_ids": [
+            "language-arts"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "First Additional Language",
+          "canonical_concept_ids": [
+            "additional-languages"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Mathematics",
+          "canonical_concept_ids": [
+            "algebra",
+            "geometry",
+            "statistics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Mathematical Literacy",
+          "canonical_concept_ids": [
+            "financial-mathematics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Life Sciences",
+          "canonical_concept_ids": [
+            "biology"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Physical Sciences",
+          "canonical_concept_ids": [
+            "physics",
+            "chemistry"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Geography",
+          "canonical_concept_ids": [
+            "geography"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "History",
+          "canonical_concept_ids": [
+            "history"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Accounting",
+          "canonical_concept_ids": [
+            "accounting"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Business Studies",
+          "canonical_concept_ids": [
+            "business-studies"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        }
+      ]
+    },
+    {
+      "qualification_id": "gh-wassce",
+      "qualification_label": "WASSCE Ghana",
+      "official_source_url": "https://waecgh.org/",
+      "verification_status": "research_required",
+      "subjects": [
+        {
+          "local_subject_title": "English Language",
+          "canonical_concept_ids": [
+            "english-language"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Core Mathematics",
+          "canonical_concept_ids": [
+            "algebra",
+            "geometry",
+            "statistics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Integrated Science",
+          "canonical_concept_ids": [
+            "scientific-method",
+            "biology",
+            "chemistry",
+            "physics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Social Studies",
+          "canonical_concept_ids": [
+            "social-studies"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Economics",
+          "canonical_concept_ids": [
+            "economics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Government",
+          "canonical_concept_ids": [
+            "government-politics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Biology",
+          "canonical_concept_ids": [
+            "biology"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Chemistry",
+          "canonical_concept_ids": [
+            "chemistry"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Physics",
+          "canonical_concept_ids": [
+            "physics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        }
+      ]
+    },
+    {
+      "qualification_id": "in-cbse-x",
+      "qualification_label": "CBSE Class X",
+      "official_source_url": "https://www.cbse.gov.in/",
+      "verification_status": "research_required",
+      "subjects": [
+        {
+          "local_subject_title": "English Language and Literature",
+          "canonical_concept_ids": [
+            "english-language",
+            "literature"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Mathematics",
+          "canonical_concept_ids": [
+            "algebra",
+            "geometry",
+            "statistics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Science",
+          "canonical_concept_ids": [
+            "scientific-method",
+            "biology",
+            "chemistry",
+            "physics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Social Science",
+          "canonical_concept_ids": [
+            "social-studies",
+            "history",
+            "geography",
+            "economics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        }
+      ]
+    },
+    {
+      "qualification_id": "in-cbse-xii",
+      "qualification_label": "CBSE Class XII",
+      "official_source_url": "https://www.cbse.gov.in/",
+      "verification_status": "research_required",
+      "subjects": [
+        {
+          "local_subject_title": "English Core",
+          "canonical_concept_ids": [
+            "english-language"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Mathematics",
+          "canonical_concept_ids": [
+            "algebra",
+            "calculus",
+            "statistics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Physics",
+          "canonical_concept_ids": [
+            "physics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Chemistry",
+          "canonical_concept_ids": [
+            "chemistry"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Biology",
+          "canonical_concept_ids": [
+            "biology"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Accountancy",
+          "canonical_concept_ids": [
+            "accounting"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Economics",
+          "canonical_concept_ids": [
+            "economics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Computer Science",
+          "canonical_concept_ids": [
+            "computer-science"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        }
+      ]
+    },
+    {
+      "qualification_id": "cam-igcse",
+      "qualification_label": "Cambridge IGCSE",
+      "official_source_url": "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-upper-secondary/",
+      "verification_status": "research_required",
+      "subjects": [
+        {
+          "local_subject_title": "English Language",
+          "canonical_concept_ids": [
+            "english-language"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Mathematics",
+          "canonical_concept_ids": [
+            "algebra",
+            "geometry",
+            "statistics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Biology",
+          "canonical_concept_ids": [
+            "biology"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Chemistry",
+          "canonical_concept_ids": [
+            "chemistry"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Physics",
+          "canonical_concept_ids": [
+            "physics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Geography",
+          "canonical_concept_ids": [
+            "geography"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "History",
+          "canonical_concept_ids": [
+            "history"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Computer Science",
+          "canonical_concept_ids": [
+            "computer-science"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        }
+      ]
+    },
+    {
+      "qualification_id": "cam-alevel",
+      "qualification_label": "Cambridge International AS & A Level",
+      "official_source_url": "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-advanced/",
+      "verification_status": "research_required",
+      "subjects": [
+        {
+          "local_subject_title": "Biology",
+          "canonical_concept_ids": [
+            "biology"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Chemistry",
+          "canonical_concept_ids": [
+            "chemistry"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Physics",
+          "canonical_concept_ids": [
+            "physics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Mathematics",
+          "canonical_concept_ids": [
+            "algebra",
+            "calculus"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Economics",
+          "canonical_concept_ids": [
+            "economics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Psychology",
+          "canonical_concept_ids": [
+            "psychology"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        }
+      ]
+    },
+    {
+      "qualification_id": "ib-dp",
+      "qualification_label": "IB Diploma Programme",
+      "official_source_url": "https://www.ibo.org/programmes/diploma-programme/",
+      "verification_status": "research_required",
+      "subjects": [
+        {
+          "local_subject_title": "Studies in Language and Literature",
+          "canonical_concept_ids": [
+            "literature"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Language Acquisition",
+          "canonical_concept_ids": [
+            "additional-languages"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Individuals and Societies",
+          "canonical_concept_ids": [
+            "social-studies",
+            "history",
+            "geography",
+            "economics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Sciences",
+          "canonical_concept_ids": [
+            "biology",
+            "chemistry",
+            "physics"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "Mathematics",
+          "canonical_concept_ids": [
+            "algebra",
+            "calculus"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        },
+        {
+          "local_subject_title": "The Arts",
+          "canonical_concept_ids": [
+            "visual-arts",
+            "music",
+            "drama-theatre"
+          ],
+          "syllabus_code": null,
+          "version_label": null,
+          "examination_year": null,
+          "effective_from": null,
+          "effective_to": null,
+          "source_document_title": null,
+          "source_publication_date": null,
+          "official_source_url": null,
+          "coverage_status": "not_started",
+          "verification_status": "research_required",
+          "note": "No official subject-specific syllabus document has been attached yet."
+        }
+      ]
+    }
+  ]
+}
