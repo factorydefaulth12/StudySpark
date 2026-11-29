@@ -169,7 +169,49 @@ create table if not exists public.curriculum_concept_mappings (
  unique (source_objective_id, target_objective_id, mapping_type)
 );
 
-create index if not exists education_authorities_country_idx on public.education_authorities(country_id);
+
+-- Topic and objective metadata for a structured, reviewable learning map.
+alter table public.curriculum_topics
+ add column if not exists topic_code text,
+ add column if not exists topic_type text not null default 'topic'
+   check (topic_type in ('topic','subtopic','unit','strand')),
+ add column if not exists canonical_concept_keys text[] not null default '{}',
+ add column if not exists difficulty_band text not null default 'not_set'
+   check (difficulty_band in ('introductory','developing','proficient','advanced','not_set'));
+alter table public.learning_objectives
+ add column if not exists objective_code text,
+ add column if not exists objective_type text not null default 'other'
+   check (objective_type in ('knowledge','skill','understanding','application','investigation','other')),
+ add column if not exists difficulty_band text not null default 'not_set'
+   check (difficulty_band in ('introductory','developing','proficient','advanced','not_set')),
+ add column if not exists estimated_minutes integer
+   check (estimated_minutes is null or estimated_minutes between 1 and 1440),
+ add column if not exists performance_criteria text;
+create index if not exists curriculum_topics_code_idx on public.curriculum_topics(syllabus_version_id, topic_code);
+create index if not exists learning_objectives_code_idx on public.learning_objectives(topic_id, objective_code);
+
+-- Explicit objective dependencies. Application-level validation must prevent cycles.
+create table if not exists public.objective_prerequisites (
+ objective_id uuid not null references public.learning_objectives(id) on delete cascade,
+ prerequisite_objective_id uuid not null references public.learning_objectives(id) on delete cascade,
+ relationship_note text,
+ created_at timestamptz not null default now(),
+ primary key (objective_id, prerequisite_objective_id),
+ check (objective_id <> prerequisite_objective_id)
+);
+create index if not exists objective_prerequisites_reverse_idx on public.objective_prerequisites(prerequisite_objective_id);
+
+-- Attach one or more source citations to a specific learning objective.
+create table if not exists public.curriculum_objective_sources (
+ objective_id uuid not null references public.learning_objectives(id) on delete cascade,
+ source_id uuid not null references public.curriculum_sources(id) on delete cascade,
+ locator text,
+ citation_note text,
+ primary key (objective_id, source_id)
+);
+create index if not exists curriculum_objective_sources_source_idx on public.curriculum_objective_sources(source_id);
+
+\ncreate index if not exists education_authorities_country_idx on public.education_authorities(country_id);
 create index if not exists education_systems_country_idx on public.education_systems(country_id);
 create index if not exists education_systems_authority_idx on public.education_systems(authority_id);
 create index if not exists academic_levels_system_idx on public.academic_levels(education_system_id, sequence_number);
@@ -199,7 +241,7 @@ alter table public.curriculum_topics enable row level security;
 alter table public.learning_objectives enable row level security;
 alter table public.curriculum_sources enable row level security;
 alter table public.curriculum_reviews enable row level security;
-alter table public.curriculum_concept_mappings enable row level security;
+alter table public.curriculum_concept_mappings enable row level security;\nalter table public.objective_prerequisites enable row level security;\nalter table public.curriculum_objective_sources enable row level security;
 
 revoke all on table public.countries, public.education_authorities, public.education_systems,
  public.academic_levels, public.awarding_bodies, public.qualifications, public.subjects,
@@ -212,7 +254,7 @@ grant select on table public.countries, public.education_authorities, public.edu
  public.academic_levels, public.awarding_bodies, public.qualifications, public.subjects,
  public.syllabus_versions, public.curriculum_topics, public.learning_objectives,
  public.curriculum_sources, public.curriculum_concept_mappings,
- public.qualification_subject_mappings to anon, authenticated;
+ public.qualification_subject_mappings, public.objective_prerequisites,\n public.curriculum_objective_sources to anon, authenticated;
 
 create policy "Public read verified qualification subject mappings" on public.qualification_subject_mappings for select to anon, authenticated using (mapping_status = 'verified');
 create policy "Public read countries" on public.countries for select to anon, authenticated using (true);
@@ -235,3 +277,17 @@ create policy "Public read source citations" on public.curriculum_sources for se
 );
 create policy "Public read reviewed concept mappings" on public.curriculum_concept_mappings for select to anon, authenticated using (reviewed_at is not null);
 -- curriculum_reviews intentionally has no client grants and no client policies.
+
+create policy "Public read objective prerequisites" on public.objective_prerequisites for select to anon, authenticated using (
+ exists (select 1 from public.learning_objectives lo join public.curriculum_topics t on t.id = lo.topic_id
+ join public.syllabus_versions sv on sv.id = t.syllabus_version_id
+ where lo.id = objective_id and sv.publication_status in ('published','archived'))
+ and exists (select 1 from public.learning_objectives pre join public.curriculum_topics pt on pt.id = pre.topic_id
+ join public.syllabus_versions psv on psv.id = pt.syllabus_version_id
+ where pre.id = prerequisite_objective_id and psv.publication_status in ('published','archived'))
+);
+create policy "Public read objective source links" on public.curriculum_objective_sources for select to anon, authenticated using (
+ exists (select 1 from public.learning_objectives lo join public.curriculum_topics t on t.id = lo.topic_id
+ join public.syllabus_versions sv on sv.id = t.syllabus_version_id
+ where lo.id = objective_id and sv.publication_status in ('published','archived'))
+);
