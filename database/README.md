@@ -42,3 +42,7 @@ The syllabus_versions table includes nullable fields for the qualification-local
 ## Topic and objective structure
 
 The curriculum_topics table supports parent-child topic trees, topic codes, topic types, canonical concept keys and difficulty bands. learning_objectives supports objective codes, objective types, difficulty bands, estimated study time and performance criteria. objective_prerequisites stores explicit prerequisite links; curriculum_objective_sources links an objective to citation metadata. Prerequisite cycles must be rejected by the import/review workflow. RLS only exposes prerequisite links when both objectives belong to published or archived syllabus versions, and objective-source links only when the objective's syllabus is published or archived.
+
+## Learning content tables
+
+The content engine uses content_lessons, content_lesson_objectives, content_lesson_sections, content_activities, content_activity_questions and content_lesson_sources. Public read access is conditional on the lesson and its syllabus version both being published or archived, and on the lesson's rights_status being original, open_licence or permission_granted. These tables receive no client write privileges; authoring and approval must happen through a future trusted server-side workflow. The curriculum SQL also normalizes previously malformed RLS statements for objective prerequisite and objective source-link tables.
