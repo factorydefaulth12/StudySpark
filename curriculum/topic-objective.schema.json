@@ -1,0 +1,257 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "StudySpark Topic and Learning Objective Catalogue",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "catalogue_status",
+    "note",
+    "records",
+    "field_guidance"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "catalogue_status": {
+      "enum": [
+        "awaiting_verified_syllabus_content",
+        "in_collection",
+        "in_review",
+        "published"
+      ]
+    },
+    "note": {
+      "type": "string"
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "syllabus_record_id",
+          "qualification_id",
+          "local_subject_title",
+          "topics",
+          "verification_status"
+        ],
+        "properties": {
+          "syllabus_record_id": {
+            "type": "string"
+          },
+          "qualification_id": {
+            "type": "string"
+          },
+          "local_subject_title": {
+            "type": "string"
+          },
+          "syllabus_code": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "version_label": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "verification_status": {
+            "enum": [
+              "research_required",
+              "in_review",
+              "verified",
+              "archived"
+            ]
+          },
+          "topics": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/topic"
+            }
+          }
+        }
+      }
+    },
+    "field_guidance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "topic_type",
+        "cognitive_level",
+        "difficulty_band",
+        "objective_type",
+        "prerequisite_rule"
+      ],
+      "properties": {
+        "topic_type": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "cognitive_level": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "difficulty_band": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "objective_type": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "prerequisite_rule": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "topic": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "topic_type",
+        "sequence_number",
+        "description",
+        "canonical_concept_ids",
+        "objectives"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "parent_topic_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "topic_type": {
+          "enum": [
+            "topic",
+            "subtopic",
+            "unit",
+            "strand"
+          ]
+        },
+        "sequence_number": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "description": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "canonical_concept_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "objectives": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/objective"
+          }
+        }
+      }
+    },
+    "objective": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "objective_text",
+        "objective_type",
+        "cognitive_level",
+        "difficulty_band",
+        "sequence_number",
+        "prerequisite_ids",
+        "source_reference_ids"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "objective_text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "objective_type": {
+          "enum": [
+            "knowledge",
+            "skill",
+            "understanding",
+            "application",
+            "investigation",
+            "other"
+          ]
+        },
+        "cognitive_level": {
+          "enum": [
+            "remember",
+            "understand",
+            "apply",
+            "analyse",
+            "evaluate",
+            "create",
+            "other"
+          ]
+        },
+        "difficulty_band": {
+          "enum": [
+            "introductory",
+            "developing",
+            "proficient",
+            "advanced",
+            "not_set"
+          ]
+        },
+        "sequence_number": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "prerequisite_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "source_reference_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
