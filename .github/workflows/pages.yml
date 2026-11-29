@@ -32,6 +32,8 @@ jobs:
           for file in curriculum/*.mjs; do node --check "$file"; done
       - name: Validate learning content references and publication rules
         run: node curriculum/validate-learning-content.mjs
+      - name: Validate assessment questions, objectives and publication rules
+        run: node curriculum/validate-assessments.mjs
   build:
     runs-on: ubuntu-latest
     needs: validate
