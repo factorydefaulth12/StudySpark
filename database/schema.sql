@@ -173,6 +173,7 @@ create index if not exists reviews_syllabus_idx on public.curriculum_reviews(syl
 create index if not exists concept_mappings_source_idx on public.curriculum_concept_mappings(source_objective_id);
 create index if not exists concept_mappings_target_idx on public.curriculum_concept_mappings(target_objective_id);
 
+alter table public.qualification_subject_mappings enable row level security;
 alter table public.countries enable row level security;
 alter table public.education_authorities enable row level security;
 alter table public.education_systems enable row level security;
@@ -190,14 +191,17 @@ alter table public.curriculum_concept_mappings enable row level security;
 revoke all on table public.countries, public.education_authorities, public.education_systems,
  public.academic_levels, public.awarding_bodies, public.qualifications, public.subjects,
  public.syllabus_versions, public.curriculum_topics, public.learning_objectives,
- public.curriculum_sources, public.curriculum_reviews, public.curriculum_concept_mappings
+ public.curriculum_sources, public.curriculum_reviews, public.curriculum_concept_mappings,
+ public.qualification_subject_mappings
 from anon, authenticated;
 
 grant select on table public.countries, public.education_authorities, public.education_systems,
  public.academic_levels, public.awarding_bodies, public.qualifications, public.subjects,
  public.syllabus_versions, public.curriculum_topics, public.learning_objectives,
- public.curriculum_sources, public.curriculum_concept_mappings to anon, authenticated;
+ public.curriculum_sources, public.curriculum_concept_mappings,
+ public.qualification_subject_mappings to anon, authenticated;
 
+create policy "Public read verified qualification subject mappings" on public.qualification_subject_mappings for select to anon, authenticated using (mapping_status = 'verified');
 create policy "Public read countries" on public.countries for select to anon, authenticated using (true);
 create policy "Public read education authorities" on public.education_authorities for select to anon, authenticated using (true);
 create policy "Public read education systems" on public.education_systems for select to anon, authenticated using (true);
