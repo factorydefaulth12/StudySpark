@@ -51,3 +51,11 @@ The content engine uses content_lessons, content_lesson_objectives, content_less
 ## Private answer keys
 
 Public content_activity_questions stores prompts and options only. Correct option IDs, model answers and grading explanations are stored separately in content_activity_answer_keys. The answer-key table has RLS enabled, receives no anon/authenticated grants, and has no client-facing read policy. A trusted server-side grading function must check answers and return appropriate feedback without exposing the answer key. Never store answer keys in the public GitHub Pages repository.
+
+
+## Assessment Engine database blueprint
+The additive `assessment-schema.sql` file depends on the curriculum foundation in `schema.sql`. It creates a public, reviewed question bank and assessment catalogue, plus private answer keys, learner attempts, responses and objective mastery records.
+
+Correct answers and rubrics receive no client grants or policies. Learners can read only their own attempt and response records. Attempt creation, attempt-limit enforcement, submission, grading, feedback release and mastery updates must be implemented in a trusted server workflow. The schema deliberately does not grant parent or teacher access; those permissions require verified guardian links, consent rules, school membership and classroom assignment checks.
+
+This blueprint has not been applied to a database and must be reviewed and tested in a dedicated StudySpark Supabase project before use.
