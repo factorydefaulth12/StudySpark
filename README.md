@@ -21,6 +21,7 @@ StudySpark is an interactive study platform for students, with SAT-style practic
 - [Curriculum database schema (review before applying)](./database/schema.sql)
 - [Database verification queries](./database/verification.sql)
 - [Firebase backend and Spark AI setup](./backend/FIREBASE_SETUP.md)
+- [Account lifecycle and onboarding design](./backend/ACCOUNT_LIFECYCLE.md)
 - [Spark AI Cloud Function](./functions/index.js)
 
 ## Global curriculum direction
