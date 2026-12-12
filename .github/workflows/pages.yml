@@ -33,6 +33,10 @@ jobs:
         run: node --check firebase/auth-service.mjs
       - name: Test Firebase authentication adapter
         run: node --test firebase/auth-service.test.mjs
+      - name: Check onboarding policy syntax
+        run: node --check firebase/onboarding-policy.mjs
+      - name: Test onboarding policy decisions
+        run: node --test firebase/onboarding-policy.test.mjs
       - name: Check curriculum JavaScript syntax
         run: |
           for file in curriculum/*.mjs; do node --check "$file"; done
