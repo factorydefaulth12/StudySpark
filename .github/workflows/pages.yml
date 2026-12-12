@@ -30,7 +30,8 @@ jobs:
       - name: Smoke-test website pages, links and PWA metadata
         run: node scripts/site-smoke-test.mjs
       - name: Check service worker JavaScript syntax
-        run: node --check sw.js\n      - name: Check Spark AI function JavaScript syntax
+        run: node --check sw.js
+      - name: Check Spark AI function JavaScript syntax
         run: node --check functions/index.js
       - name: Check server onboarding helper syntax
         run: node --check functions/onboarding.js
