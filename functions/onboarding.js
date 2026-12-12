@@ -21,7 +21,7 @@ function createPendingProfile({ authUser, submitted = {}, now }) {
   if (!ACCOUNT_TYPES.has(submitted.accountType)) {
     throw new TypeError("Choose a supported account type.");
   }
-  if (!now || typeof now !== "object" || typeof now.toMillis !== "function") {
+  if (!now || typeof now !== "object") {
     throw new TypeError("A trusted server timestamp is required.");
   }
 
