@@ -2,6 +2,8 @@ const { onCall, HttpsError } = require("firebase-functions/v2/https");
 const { defineSecret } = require("firebase-functions/params");
 const { initializeApp } = require("firebase-admin/app");
 const { getFirestore, FieldValue } = require("firebase-admin/firestore");
+const { getAuth } = require("firebase-admin/auth");
+const { createPendingProfile } = require("./onboarding");
 
 initializeApp();
 const db = getFirestore();
@@ -47,6 +49,67 @@ function buildSystemPrompt(profile, mode, curriculum) {
     context ? `Selected curriculum context (not verified unless explicitly marked):\n${context}` : "No curriculum context was supplied."
   ].join("\n\n");
 }
+
+
+/**
+ * Create a minimal pending profile after Firebase Auth email verification.
+ * No client-provided age, consent, school authority, role or status is trusted.
+ */
+exports.provisionPendingProfile = onCall({
+  region: "europe-west1",
+  enforceAppCheck: true,
+  timeoutSeconds: 30,
+  memory: "256MiB"
+}, async (request) => {
+  if (!request.auth) {
+    throw new HttpsError("unauthenticated", "Sign in before completing registration.");
+  }
+
+  let authUser;
+  try {
+    authUser = await getAuth().getUser(request.auth.uid);
+  } catch (error) {
+    console.error("Could not load authenticated user for onboarding.");
+    throw new HttpsError("unauthenticated", "Your sign-in session could not be verified.");
+  }
+
+  if (authUser.emailVerified !== true) {
+    throw new HttpsError("failed-precondition", "Verify your email before continuing.");
+  }
+
+  let profile;
+  try {
+    profile = createPendingProfile({
+      authUser,
+      submitted: {
+        accountType: request.data && request.data.accountType,
+        displayName: request.data && request.data.displayName
+      },
+      now: FieldValue.serverTimestamp()
+    });
+  } catch (error) {
+    throw new HttpsError("invalid-argument", error.message);
+  }
+
+  const profileRef = db.collection("userProfiles").doc(authUser.uid);
+  const auditRef = db.collection("accountAuditEvents").doc();
+  await db.runTransaction(async (transaction) => {
+    const existing = await transaction.get(profileRef);
+    if (existing.exists) {
+      throw new HttpsError("already-exists", "A StudySpark profile already exists for this account.");
+    }
+    transaction.create(profileRef, profile);
+    transaction.create(auditRef, {
+      eventType: "account_profile_submitted",
+      targetUid: authUser.uid,
+      accountType: profile.accountType,
+      newStatus: "pending_review",
+      createdAt: FieldValue.serverTimestamp()
+    });
+  });
+
+  return { status: "pending_review", message: "Your registration has been submitted for review." };
+});
 
 exports.sparkChat = onCall({
   region: "europe-west1",
