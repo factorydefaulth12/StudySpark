@@ -12,10 +12,18 @@ This document defines the safe sequence for introducing Firebase Authentication 
 - The Firestore database exists in Production mode.
 - The repository's `firestore.rules` denies every direct client read and write.
 - The public website is still a static browser prototype. It does not import the Firebase SDK or provide live sign-in.
-- No trusted profile-provisioning function has been deployed.
+- A callable `provisionPendingProfile` has been added to the Functions source, but has not been deployed or connected to the public website.
 - No parent/guardian verification or school verification workflow is live.
 
 Enabling a provider in Firebase Console does not, by itself, create a complete StudySpark account system.
+
+## 1A. Pending profile provisioning code
+
+The Functions source now includes `provisionPendingProfile`. It requires an authenticated request, App Check, and a Firebase Authentication user whose email is verified according to the Admin SDK. It creates a minimal `pending_review` profile and a small audit event in one Firestore transaction.
+
+The callable accepts only the selected account type and display name. It does not accept or store a client-claimed age band, date of birth, country verification, guardian consent, school authority, role, or active status. Those checks remain separate prerequisites for approval. A repeated submission cannot overwrite an existing profile.
+
+**Deployment is blocked for now:** the project is still on Spark, Cloud Functions deployment requires billing-enabled infrastructure, App Check has not been configured for the client, and no adult-reviewed production onboarding/privacy process is in place. Do not upgrade or deploy without explicit adult review.
 
 ## 2. Account lifecycle
 
