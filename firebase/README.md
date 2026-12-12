@@ -19,7 +19,7 @@ do not need Firebase credentials or a live project.
 This adapter does **not** create a Firestore profile, assign an age band, choose
 an account role, approve a guardian, verify a school, or grant access to student
 data. Those actions must come from a trusted server-side onboarding workflow.
-The public StudySpark site is not wired to this adapter yet.
+The public StudySpark site is not wired to this adapter yet. The new `registration-flow.mjs` coordinates email verification with profile submission, and `firebase-registration-client.mjs` binds that flow to an already-initialised Firebase Auth/Functions client. These modules are tested but not yet imported by the public page.
 
 Before browser integration:
 1. Add the exact production website domain to Firebase Authentication's
@@ -31,6 +31,14 @@ Before browser integration:
    sign-out on the actual hosted domain.
 4. Configure App Check for the real web client and deploy the callable only after an adult has reviewed billing, privacy and safeguarding requirements.
 5. Complete jurisdiction-specific eligibility and guardian-consent review before granting learner access.
+
+## Registration integration modules
+
+- `registration-flow.mjs`: verifies the email-verification step before asking the server to provision a pending profile.
+- `firebase-registration-client.mjs`: composes the Auth adapter with the `provisionPendingProfile` callable in `europe-west1`.
+- `REGISTRATION_FLOW.md`: integration sequence and deployment requirements.
+
+The callable enforces App Check. The web client must initialise App Check with the approved provider before calling it. No Firebase web configuration or App Check site key has been committed.
 
 ## Tests
 
