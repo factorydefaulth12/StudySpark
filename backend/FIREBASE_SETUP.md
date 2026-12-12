@@ -2,9 +2,19 @@
 
 ## Current status
 
-This repository contains a Firebase backend scaffold. It is **not connected to a Firebase project yet**. No Firebase project has been created, no authentication provider is configured, no database has been deployed, and Spark AI is not live.
+The dedicated Firebase project and its first backend services have been created.
 
-The scaffold is separate from the older Supabase/MUSICALI/Acoulys projects.
+Confirmed from the Firebase Console:
+- Firebase project: `studyspark-factory`.
+- Web app registered: StudySpark Web.
+- Authentication providers enabled: Email/Password and Google.
+- Cloud Firestore database: `(default)`, Standard edition, Native mode, multi-region `nam5` (United States).
+- Billing plan: Spark (no-cost).
+- Scheduled Firestore backups: disabled.
+
+The Firestore database was created in Production mode. Its initial rules are expected to deny all client reads and writes; verify the Rules tab before deploying or connecting any client data flows. No collection-specific client permissions have been deployed.
+
+The frontend is still a static GitHub Pages app. Firebase Authentication and Firestore are not yet wired into the frontend. Spark AI is not live. The callable Cloud Function in this repository is a scaffold only.
 
 ## Planned services
 
@@ -18,12 +28,19 @@ GitHub Pages can continue serving the static frontend while the backend is devel
 
 ## Security defaults
 
-- Firestore rules currently deny all direct client reads and writes. Do not loosen them until each collection has a tested ownership and role model.
+- Firestore rules currently deny all direct client reads and writes in the repository. Do not loosen them until each collection has a tested ownership and role model.
 - Spark AI requires a signed-in Firebase user, an active server-provisioned profile, an allowed age band and App Check.
 - API credentials are stored as Firebase secrets. Never add an OpenAI key, Firebase Admin credential or private service credential to HTML, browser JavaScript, GitHub Pages or committed files.
 - The first Spark AI prototype has a conservative daily request limit per user. This is an initial guardrail, not a complete anti-abuse or billing-control system.
 - The function sends only the current message and selected curriculum context to the AI provider. Do not send private student records or parent/teacher notes.
 - The initial prompt is a baseline safeguard, not a substitute for safety review, abuse monitoring, age-appropriate testing or local privacy/legal review.
+
+## Billing and deployment constraints
+
+- The Firebase project is currently on the Spark plan. Keep it there unless a parent/guardian reviews and explicitly approves any billing change.
+- Deploying Cloud Functions requires the Blaze plan and a linked billing account. Do not upgrade or deploy paid services without that approval.
+- OpenAI API usage is billed separately from a ChatGPT subscription. Do not add an API key until an adult has reviewed the billing and usage controls.
+- Prefer free-tier-compatible work first: repository implementation, static frontend improvements, local/emulator tests where available, Authentication setup and Firestore rules design.
 
 ## Files
 
@@ -33,18 +50,17 @@ GitHub Pages can continue serving the static frontend while the backend is devel
 - functions/package.json: pinned server dependencies.
 - functions/.env.example: safe placeholder only.
 
-## Setup sequence
+## Remaining setup sequence
 
-1. Connect the Firebase integration and create a dedicated StudySpark Firebase project. Choose a region and review billing requirements before enabling paid services.
-2. Register a Web app in Firebase and configure Authentication providers.
-3. Enable Cloud Firestore in a supported region and deploy the deny-by-default rules.
-4. Enable Firebase App Check for the web client and configure its production provider.
-5. Install dependencies in functions/ and commit the package lockfile.
-6. Set the OpenAI key with firebase functions:secrets:set OPENAI_API_KEY. Do not paste it into source files or chat.
-7. Deploy the callable function only after the project, billing settings, App Check and profile provisioning are configured.
-8. Create a server-controlled onboarding process that verifies eligibility and writes userProfiles/{uid} with accountStatus active and one supported age band.
-9. Add and test collection-specific Firestore rules before exposing client reads or writes.
-10. Connect the frontend using Firebase's public web configuration. Firebase web config is not an admin credential, but Authentication, App Check, Firestore rules and authorised domains must still be configured correctly.
+1. Verify the Firestore Rules tab still contains the production deny-all rules.
+2. Configure Firebase App Check for the registered web app before exposing authenticated database operations.
+3. Decide and document country-specific age/consent and privacy requirements for 13–14 year olds.
+4. Design a trusted onboarding process that verifies eligibility and writes server-controlled `userProfiles/{uid}` records. Do not allow users to self-assign privileged roles or mark their own profiles as verified.
+5. Design collection-specific Firestore rules and test ownership, parent/guardian scope, school membership and teacher permissions before enabling client access.
+6. Add Firebase's public web configuration to the frontend through a clearly separated client config module. Firebase web config is not an admin credential, but Authentication, App Check, Firestore rules and authorised domains must still be configured correctly.
+7. Implement and test authentication flows without exposing student data until onboarding and authorization are ready.
+8. Only consider Cloud Functions and Spark AI after an adult has reviewed the required Blaze billing plan, OpenAI API billing, usage budgets and safety controls.
+9. Add a trusted server-side curriculum retrieval layer that supplies only approved, versioned curriculum content to Spark AI.
 
 ## Important product decisions still required
 
