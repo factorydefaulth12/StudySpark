@@ -37,6 +37,14 @@ jobs:
         run: node --check firebase/onboarding-policy.mjs
       - name: Test onboarding policy decisions
         run: node --test firebase/onboarding-policy.test.mjs
+      - name: Check profile factory syntax
+        run: node --check firebase/profile-factory.mjs
+      - name: Test pending profile factory
+        run: node --test firebase/profile-factory.test.mjs
+      - name: Check account lifecycle syntax
+        run: node --check firebase/account-lifecycle.mjs
+      - name: Test account approval safeguards
+        run: node --test firebase/account-lifecycle.test.mjs
       - name: Check curriculum JavaScript syntax
         run: |
           for file in curriculum/*.mjs; do node --check "$file"; done
