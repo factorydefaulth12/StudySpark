@@ -37,6 +37,14 @@ jobs:
         run: node --check firebase/auth-service.mjs
       - name: Test Firebase authentication adapter
         run: node --test firebase/auth-service.test.mjs
+      - name: Check registration flow syntax
+        run: node --check firebase/registration-flow.mjs
+      - name: Test registration flow
+        run: node --test firebase/registration-flow.test.mjs
+      - name: Check Firebase registration client syntax
+        run: node --check firebase/firebase-registration-client.mjs
+      - name: Test Firebase registration client
+        run: node --test firebase/firebase-registration-client.test.mjs
       - name: Check onboarding policy syntax
         run: node --check firebase/onboarding-policy.mjs
       - name: Test onboarding policy decisions
