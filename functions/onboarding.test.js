@@ -57,7 +57,7 @@ test("rejects missing Auth UID, invalid account type and missing server timestam
   }), /account type/);
   assert.throws(() => createPendingProfile({
     authUser: { uid: "auth-123", emailVerified: true },
-    submitted: { accountType: "student" }, now: {}
+    submitted: { accountType: "student" }, now: null
   }), /server timestamp/);
 });
 
