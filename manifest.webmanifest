@@ -1,0 +1,18 @@
+{
+  "name": "StudySpark",
+  "short_name": "StudySpark",
+  "description": "An independent learning workspace for practice, planning and curriculum exploration.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#100d18",
+  "theme_color": "#171126",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
