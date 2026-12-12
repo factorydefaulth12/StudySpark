@@ -12,6 +12,7 @@ do not need Firebase credentials or a live project.
 - Password-reset email and sign-out helpers.
 - Auth-state observer with unsubscribe support.
 - Registration and sign-in results explicitly report onboarding as `pending`.
+- The Functions source now includes an App Check-protected `provisionPendingProfile` callable that creates only a minimal `pending_review` profile after Admin SDK email-verification checks. It is not deployed.
 
 ## Deliberate limits
 
@@ -28,8 +29,8 @@ Before browser integration:
    never place service-account credentials in browser code.
 3. Test email verification, Google popup behaviour, password reset, and
    sign-out on the actual hosted domain.
-4. Complete server-side profile provisioning and jurisdiction-specific
-   guardian-consent review before granting learner access.
+4. Configure App Check for the real web client and deploy the callable only after an adult has reviewed billing, privacy and safeguarding requirements.
+5. Complete jurisdiction-specific eligibility and guardian-consent review before granting learner access.
 
 ## Tests
 
