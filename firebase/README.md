@@ -1,0 +1,40 @@
+# Firebase client authentication adapter
+
+This folder contains a small, testable adapter around the Firebase Authentication
+modular SDK. The browser SDK is passed in by the page so tests can use stubs and
+do not need Firebase credentials or a live project.
+
+## Included behaviour
+
+- Email registration sends a verification email.
+- Email sign-in rejects unverified email accounts and signs them out.
+- Google sign-in uses the enabled Google provider.
+- Password-reset email and sign-out helpers.
+- Auth-state observer with unsubscribe support.
+- Registration and sign-in results explicitly report onboarding as `pending`.
+
+## Deliberate limits
+
+This adapter does **not** create a Firestore profile, assign an age band, choose
+an account role, approve a guardian, verify a school, or grant access to student
+data. Those actions must come from a trusted server-side onboarding workflow.
+The public StudySpark site is not wired to this adapter yet.
+
+Before browser integration:
+1. Add the exact production website domain to Firebase Authentication's
+   authorised domains.
+2. Initialise Firebase using the Web App configuration from the Firebase
+   Console. The Web API key is public client configuration, not an Admin key;
+   never place service-account credentials in browser code.
+3. Test email verification, Google popup behaviour, password reset, and
+   sign-out on the actual hosted domain.
+4. Complete server-side profile provisioning and jurisdiction-specific
+   guardian-consent review before granting learner access.
+
+## Tests
+
+Run from the repository root:
+
+```sh
+node --test firebase/auth-service.test.mjs
+```
