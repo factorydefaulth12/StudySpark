@@ -1,5 +1,7 @@
 # StudySpark Firebase backend setup
 
+Account creation and student/guardian/school onboarding are specified in [ACCOUNT_LIFECYCLE.md](./ACCOUNT_LIFECYCLE.md). This is a design document; those workflows are not deployed.
+
 ## Current status
 
 The dedicated Firebase project and its first backend services have been created.
