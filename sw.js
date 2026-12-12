@@ -27,5 +27,5 @@ self.addEventListener("fetch", event => {
       caches.open(CACHE_NAME).then(cache => cache.put(request, copy));
     }
     return response;
-  }).catch(() => caches.match("./index.html"))));
+  }).catch(error => { if (request.mode === "navigate") return caches.match("./index.html"); throw error; })));
 });
