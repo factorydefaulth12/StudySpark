@@ -1,11 +1,16 @@
 {
-  "name":"studyspark-functions",
-  "private":true,
-  "description":"Trusted StudySpark server functions, including Spark AI.",
-  "engines":{"node":"20"},
-  "scripts":{"lint":"node --check index.js"},
-  "dependencies":{
-    "firebase-admin":"13.0.2",
-    "firebase-functions":"6.3.2"
+  "name": "studyspark-functions",
+  "private": true,
+  "description": "Trusted StudySpark server functions, including Spark AI.",
+  "engines": {
+    "node": "20"
+  },
+  "scripts": {
+    "lint": "node --check index.js && node --check onboarding.js",
+    "test": "node --test onboarding.test.js"
+  },
+  "dependencies": {
+    "firebase-admin": "13.0.2",
+    "firebase-functions": "6.3.2"
   }
 }
